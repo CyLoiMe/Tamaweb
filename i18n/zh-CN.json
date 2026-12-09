@@ -1,0 +1,2738 @@
+{
+  "exact": {
+    "#Hubchi": "#Hubchi日常",
+    "#onthatgrind": "#努力搬砖中",
+    "#sunny": "#阳光正好",
+    "#vibing": "#惬意摸鱼中",
+    "(Case sensitive)": "（区分大小写）",
+    "(Make sure you are searching for user id, not pet name)": "（请确认输入的是用户 ID，而不是宠物名字）",
+    "(active)": "（已激活）",
+    "(adult)": "（成年期）",
+    "(after dehydration)": "（缺水后）",
+    "(baby)": "（婴儿期）",
+    "(child)": "（幼儿期）",
+    "(elder)": "（老年期）",
+    "(inactive)": "（未激活）",
+    "(located in the profile section)": "（可在个人档案页底部查看）",
+    "(teen)": "（少年期）",
+    "+ Add mod": "+ 添加模组",
+    "+ Growth": "速生+",
+    "+ Harvests": "丰产+",
+    "+ Health Duration": "耐久+",
+    "+ Wet Duration": "保湿+",
+    "+ shell size": "+ 放大外壳",
+    "+ view size": "+ 放大画面",
+    ", and": "和",
+    ", but please": "，但请务必",
+    "- shell size": "- 缩小外壳",
+    "- view size": "- 缩小画面",
+    "8BALL": "神奇八号球",
+    "8ball": "神奇八号球",
+    "<small>when the skill's progress bar turns <b>orange</b> or <b>green</b></small>": "<small>当技能进度条变成<b>橙色</b>或<b>绿色</b>时</small>",
+    "A butterfly landed on me! #ButterflyFriends": "有只小蝴蝶停在我头顶上啦！#蝴蝶好朋友",
+    "ACCEPT": "确定",
+    "ANGEL HALO": "天使光环",
+    "ANGEL WINGS": "天使之翼",
+    "ANGRY BUNNY FISH": "暴躁兔耳鱼",
+    "ANTENNA FISH": "天线鱼",
+    "APPETITE STIM": "开胃剂",
+    "ARCADE": "街机厅",
+    "ARCADE MACHINES": "街机",
+    "ARCADE SOFA": "街机沙发",
+    "ASTRA": "星际大厅",
+    "ASTRA CACTUS": "星际仙人掌",
+    "ASTRA SOFA": "星际沙发",
+    "Abandonment": "离别通知",
+    "Accept": "确定",
+    "Accessories": "配饰",
+    "Accessory": "配饰",
+    "According to experts, small steps lead to big success, and you’re right on track!": "专家指出，小步向前终将汇成大成就，你现在正走在最棒的节奏上！",
+    "Achievements": "成就",
+    "Add Friend": "添加好友",
+    "Add furniture": "添加家具",
+    "Add to home screen": "添加到主屏幕",
+    "After copying the code, open Tamaweb on another device and paste the code in settings > input code": "复制之后，在另一台设备打开 Tamaweb，前往“设置 > 输入代码”粘贴即可",
+    "Age up your pet": "让你的宠物长大进阶",
+    "All you had to do ...": "这波操作稳了……",
+    "Alone": "独自前往",
+    "Already letting": "这么快就让",
+    "Ambitious": "事业狂",
+    "And drink it immediately!": "买到后马上喝下去！",
+    "Animals": "小动物",
+    "Anyone wanna talk? #bored": "有人在吗？聊聊天呀 #好无聊",
+    "Aquarium": "水族箱展示",
+    "Arcade Machines": "街机",
+    "Arcade Sofa": "街机沙发",
+    "Are you sure you want to cancel the current placement?": "确定要取消本次摆放调整吗？",
+    "Are you sure you want to completely delete your data? this will reset your pets, achievements, online id and everything else!": "确定要彻底清空所有数据吗？这会重置你的所有宠物、成就、线上 ID 等全部记录！",
+    "Are you sure you want to delete your saved pet?": "确定要删除当前保存的宠物吗？",
+    "Are you sure you want to remove all dead plants?": "确定要清除所有已枯萎的植物吗？",
+    "Are you sure you want to remove this furniture from the room?": "确定要把这件家具从房间里收起来吗？",
+    "Are you sure you want to return home?": "确定要返回家中吗？",
+    "Are you sure?": "确定吗？",
+    "Are you sure? There is no way to revert this.": "再次确认：此操作一旦执行无法撤销！",
+    "Are you sure? This will make your pets automatically age up after a certain amount of time": "确定开启吗？开启后宠物在经过一定时间后会自动长大。",
+    "Are you sure? This will remove your current pet": "确定吗？这会覆盖并移除你当前的宠物",
+    "Artistic": "艺术大师",
+    "As I see it, yes.": "依我看，是的。",
+    "Ask again later.": "晚点再来问吧。",
+    "Astra Cactus": "星际仙人掌",
+    "Astra Sofa": "星际沙发",
+    "Ate way too much snacks... #toothache": "零食吃太多啦…… #牙疼",
+    "Athletic": "运动健将",
+    "Attend concert": "听演唱会",
+    "Attract Animal": "吸引小动物",
+    "Auto aging:": "自动成长：",
+    "Automatic aging turned off": "已关闭自动成长",
+    "Automatic aging turned on": "已开启自动成长",
+    "Autumn": "金秋",
+    "BALL": "皮球",
+    "BAMBOO": "竹子",
+    "BANANA": "香蕉",
+    "BEAR": "泰迪熊",
+    "BEAR HAT": "小熊帽",
+    "BIG PUMPKIN": "大南瓜",
+    "BIRD STAND": "小鸟栖架",
+    "BITES": "美食厨房",
+    "BLUE": "湛蓝卧室",
+    "BLUE SOFA": "蓝色沙发",
+    "BLUE STAND": "蓝色边桌",
+    "BLUE TULIP": "蓝郁金香",
+    "BOUQUET": "手捧花束",
+    "BOWL OF RAMEN": "拉面",
+    "BREAD": "面包",
+    "BREADROLLS": "小面包卷",
+    "BUNNY BALLOON": "兔兔气球",
+    "BUNNY BURGER": "兔兔汉堡",
+    "BUNNY FISH": "兔耳鱼",
+    "BUNNY MOOKO": "兔兔慕斯奶",
+    "BUTTER": "黄油",
+    "BUTTER STEAK": "黄油牛排",
+    "Back": "返回",
+    "Backup": "备份",
+    "Backyard": "后院",
+    "Bath": "洗澡",
+    "Bathe your pet": "给宠物洗澡",
+    "Be converted": "接受转化",
+    "Better not tell you now.": "现在还是先别告诉你为好。",
+    "Beware. Visitor. and one who remains.": "小心。来访者。以及滞留此地之人。",
+    "Big Pumpkin": "大南瓜",
+    "Bird Stand": "小鸟栖架",
+    "Bladder need drops slower.": "很能憋尿，上厕所需求涨得更慢。",
+    "Bladder need drops way faster.": "憋不住尿，上厕所需求更快满。",
+    "Bless": "赐福",
+    "Blue Sofa": "蓝色沙发",
+    "Blue Stand": "蓝色边桌",
+    "Body Builder": "健身教练",
+    "Botanist": "植物学家",
+    "Breaking Alert: Big Achievements Ahead!": "快讯提醒：前方有重大成就正在等你！",
+    "Breaking Alert: Your Voice Matters and So Do You!": "重要提醒：你的声音很珍贵，你也是！",
+    "Breaking Headlines: You are the best!": "重磅头条：你就是最棒的！",
+    "Breaking News: A Bright Future Awaits You!": "重磅消息：绚丽未来正在前面向你招手！",
+    "Breaking News: Local Hero Spreads Happiness with Every Step!": "突发新闻：本地小英雄步步播撒快乐！",
+    "Breaking News: Positivity Levels at an All-Time High!": "号外新闻：正能量指数创下历史新高！",
+    "Breaking News: You Are Enough, Just As You Are!": "暖心快讯：现在的你，就已经足够美好！",
+    "Breaking Update: You’re Learning and Growing Every Day!": "成长速递：你每天都在悄悄进化变强！",
+    "Breaking hearts in the best way, your compassion and care are unmatched. The world is lucky to have you!": "用最温柔的方式融化人心，你的体贴与关心无可比拟。有你在真是太幸运了！",
+    "Browse": "浏览本地图片",
+    "Buy food or snacks": "购买主食或零食",
+    "Buy furniture": "购买家具",
+    "Buy some medicine from the market...": "快去集市买些药水……",
+    "CABBAGE": "卷心菜",
+    "CANCEL": "取消",
+    "CAPPUCCINO": "卡布奇诺",
+    "CAR CITY": "汽车城",
+    "CARE:": "照料度：",
+    "CARROT": "胡萝卜",
+    "CC CABINET": "缤纷橱柜",
+    "CC Cabinet": "缤纷橱柜",
+    "CC PLANT": "缤纷绿植",
+    "CC Plant": "缤纷绿植",
+    "CHEESE": "芝士",
+    "CHEESE N BREAKFAST": "芝士早餐拼盘",
+    "CHOCO CAKE SLICE": "巧克力切片蛋糕",
+    "CHOCOLATE PIE": "巧克力派",
+    "CITY COUCH": "都市沙发",
+    "CITY PLANT": "都市盆栽",
+    "CITY TOY CAR": "都市玩具车",
+    "CLAW MACHINE": "娃娃机",
+    "CLOOD SOFA": "软云沙发",
+    "CLOOF": "克鲁夫头套",
+    "CLOUD SOFA": "云朵沙发",
+    "CLR BOOKSHELF": "彩色书架",
+    "CLR bookshelf": "彩色书架",
+    "COLLAGE": "拼贴风房间",
+    "COLLAGE BUCKET": "拼贴画桶",
+    "CONE CAP": "圆锥帽",
+    "COTTON CANDY": "棉花糖",
+    "CRAB DISH": "螃蟹大餐",
+    "CRABSTEW": "炖螃蟹",
+    "CREAM ICEPACK": "奶油雪糕",
+    "CROWN": "皇冠",
+    "CUPCAKE": "纸杯蛋糕",
+    "CUPID WINGS": "丘比特之翼",
+    "CYAN TULIP": "青郁金香",
+    "Camera Chef": "拍照大厨",
+    "Can I come over to hang out?": "我可以去你家找你玩吗？",
+    "Can go for a bite #hungy": "好想吃点东西呀 #饿扁了",
+    "Can't load the camera on this device": "当前设备无法开启摄像头",
+    "Cancel": "取消",
+    "Cannot predict now.": "暂时无法占卜出结果。",
+    "Care": "照料",
+    "Catch a fish": "在钓鱼塘钓起鱼儿",
+    "Catch every type of fish!": "集齐图鉴中所有种类的鱼！",
+    "Change Theme": "切换界面主题",
+    "Change back": "变回原样",
+    "Character code is corrupted": "角色存档代码已损坏",
+    "Charismatic": "万人迷",
+    "Chasing rainbows today! #ColorChase": "今天在草地上追逐彩虹！#追虹行动",
+    "Check out the new:": "本次更新亮点：",
+    "Check social media posts": "浏览社交动态",
+    "Checkout my stand!": "快来看看我的小摊位！",
+    "Chill": "佛系青年",
+    "City Couch": "都市沙发",
+    "City Plant": "都市盆栽",
+    "City Toy Car": "都市玩具车",
+    "Claw Machine": "娃娃机",
+    "Clean the room": "打扫房间",
+    "Cleaning": "清洁",
+    "Cleanliness need drops slower.": "卫生值下降得更慢。",
+    "Cleanliness need drops way faster.": "特别容易弄脏，卫生值掉得很快。",
+    "Clear out all the leaves before the timer runs out!": "在倒计时结束前把落叶全部扫光！",
+    "Clingy": "黏人精",
+    "Clood Sofa": "软云沙发",
+    "Close": "关闭",
+    "Clothing Store": "幽冥服饰店",
+    "Cloud Sofa": "云朵沙发",
+    "Collage Bucket": "拼贴画桶",
+    "Collections": "图鉴收藏",
+    "Community Spotlight: Heart of Gold Found Right Here!": "社区聚焦：这里藏着一颗金子般的心！",
+    "Community leaders have nominated you as a shining example of resilience and hope. Congratulations!": "社区伙伴们一致推举你为韧性与希望的闪耀榜样。祝贺你！",
+    "Concentrate and ask again.": "集中精神再问一次吧。",
+    "Connecting...": "连接中...",
+    "Constantly wants to play with their items and gets higher happiness boost from playing with them.": "总是想玩自己的玩具，玩耍时获得更多快乐。",
+    "Continue": "继续",
+    "Continue (Unsafe)": "继续（有风险）",
+    "Cook": "做饭",
+    "Cooking overhaul": "烹饪系统重制",
+    "Copied!": "已复制！",
+    "Copy your save code from the box below:": "请从下方文本框中复制你的存档码：",
+    "Correct": "答对啦",
+    "Craft": "制作",
+    "Cuisine Enthusiast": "美食鉴赏家",
+    "Customizable": "自由装修",
+    "DD HEAD": "双角头饰",
+    "DEAD": "已枯萎",
+    "DEHYDRATED": "已缺水",
+    "DEMON HORNS": "恶魔角",
+    "DEMON WINGS": "恶魔之翼",
+    "DIES IN:": "枯萎倒计时：",
+    "DISCOUNT DAY!": "特惠日！",
+    "DOG BOX": "狗狗纸箱",
+    "DRUMSTICK": "大鸡腿",
+    "DUMBLE": "哑铃",
+    "DUMPLINGS": "饺子",
+    "Daily Boost: You’re the Reason Today is Special!": "每日充能：因为有你，今天才如此特别！",
+    "Daily Highlight: You’re a True Inspiration!": "每日高光：你真是大家的灵感灯塔！",
+    "Daily Reminder: You Deserve the Good Things Coming Your Way!": "每日提醒：你值得即将到来的一切美好！",
+    "Danced in a raindrop, got soaked! #RaindropDance": "在小雨滴里跳了支舞，全身都湿透啦！#雨滴圆舞曲",
+    "DayMail sends you warm holiday wishes and a joyous New Year!": "每日邮报祝你节日温暖快乐，新年万事顺意！",
+    "Dead ones": "已枯萎的植物",
+    "Deep Sleeper": "嗜睡虫",
+    "Default": "默认",
+    "Dehydrates in:": "缺水倒计时：",
+    "Depressed": "郁郁寡欢",
+    "Dewdrop crystal ball. Big adventures ahead! #DewdropVisions": "透过小露珠看世界，像水晶球一样，前方一定有大冒险！#露珠占卜",
+    "Dig up treasure": "挖掘宝藏",
+    "Discipline": "教养",
+    "Discount Day!": "集市大特惠！",
+    "Discovered a secret path in the woods. #MysteryTrail": "在林间发现了一条神秘小路！#秘密小径",
+    "Do a Homeworld Getaways activity": "完成母星度假活动",
+    "Do you want to eat a delivered item right now?": "要现在吃一份刚送到的外卖吗？",
+    "Do you want to go hang out at the game center?": "要不要一起去游戏厅玩？",
+    "Do you want to go hang out at the mall?": "要不要一起去购物中心玩？",
+    "Do you want to install Tamaweb as an app?": "要把 Tamaweb 安装到桌面作为应用吗？",
+    "Do you want to receive a new egg?": "你想领取一颗新的宠物蛋吗？",
+    "Do you want to save the current placement?": "要保存当前的摆放位置吗？",
+    "Dog Box": "狗狗纸箱",
+    "Don't have enough money!": "金币不够了！",
+    "Don’t count on it.": "别太指望了。",
+    "Double rewards during the xmas event!": "圣诞活动双倍奖励中！",
+    "Download complete!": "更新下载完成！",
+    "Downloading update...": "正在下载更新...",
+    "During xmas, you'll receive 2x rewards from opening mission chests, so don't forget to check them out!": "圣诞活动期间，打开任务宝箱将获得双倍奖励，可别忘了领取哦！",
+    "Dust Magnet": "吸尘器",
+    "EGG": "鸡蛋",
+    "EGGFISH": "蛋蛋鱼",
+    "ENDURANCE SKILL POTION": "耐力药水",
+    "EQUIPPED": "已佩戴",
+    "EXPRESSION SKILL POTION": "表现力药水",
+    "Earn points at school": "在学校上课得分",
+    "Earns more from skill jobs and loses less fun from them.": "做技能打工赚得更多，掉的快乐值更少。",
+    "Earns more money from work.": "打工时赚取更多金币。",
+    "Eat": "喂食",
+    "Eat food": "吃东西",
+    "Empty inventory": "背包空空如也",
+    "Ending work early will result in no rewards.": "提前结束打工将无法获得任何报酬。",
+    "Endurance": "耐力",
+    "Enjoy!": "请慢用！",
+    "Enjoy...?!": "请慢……用？！",
+    "Ensure you search for their": "请确认你搜索的是对方的",
+    "Enter Hubchi?": "要进入 Hubchi 线上广场吗？",
+    "Enter Name and Gender:": "请输入名字并选择性别：",
+    "Enter URL:": "输入图片链接：",
+    "Enter Underworld": "进入幽冥界",
+    "Enter a new name for your pet:": "给宠物起个新名字：",
+    "Enter code:": "输入代码：",
+    "Enter your friend's username (or UID):": "输入好友的用户名（或 UID）：",
+    "Error! Cannot connect.": "出错了！无法连接到服务器。",
+    "Even the smallest things you do make a difference. You’re creating ripples of kindness and hope everywhere you go.": "哪怕再微小的一件小事也在带来改变，你正将善意与希望的涟漪洒满所到之处。",
+    "Even though you didn't take very good care of me, I still fondly look back on our journey. Please take care.": "虽然你平时没能把我照顾得太周到，但我依然很怀念我们一起走过的这段时光。请你也要保重呀。",
+    "Even when you don’t see it, your kindness and warmth inspire those around you. Keep shining!": "就算自己没察觉，你的善良与温暖也早已悄然照亮了周围的伙伴。继续发光发热吧！",
+    "Every challenge you face is shaping you into someone even more incredible. Trust the process, you’re doing great.": "每一次挑战都在把你打磨得更加闪亮。相信成长的节奏，你已经做得很好啦。",
+    "Everyone’s raving about your kindness, courage, and charm. Keep making waves!": "大家都在津津乐道你的善良、勇气与魅力，继续大放异彩吧！",
+    "Excels in Endurance classes.": "擅长耐力课程。",
+    "Excels in Expression classes.": "擅长表现力课程。",
+    "Excels in Logic classes.": "擅长逻辑力课程。",
+    "Exclusive Feature: Your Strength is Quietly Changing the World!": "深度专栏：你的坚韧正在悄悄改变世界！",
+    "Exclusive Interview: Experts Agree, You’re Doing Great!": "独家专访：专家一致认可，你做得太棒啦！",
+    "Exclusive Potions": "限定药水礼盒",
+    "Exec undefinedFunction": "调试函数已触发",
+    "Exit the game?": "要退出这个小游戏吗？",
+    "Experience": "成长经历",
+    "Explore alien forest": "探索外星森林",
+    "Export": "导出存档",
+    "Exported!": "已导出！",
+    "Expression": "表现力",
+    "Expressive": "表达能手",
+    "Extra! Extra! You’re Loved More Than Words Can Say!": "号外！号外！你比想象中更受欢迎！",
+    "Eyewitness accounts reveal that your smile can turn any frown upside down. Keep spreading joy!": "目击者证实，只要看到你的笑容，乌云也会一扫而空。继续散播欢乐吧！",
+    "FIDGET SPINNER": "指尖陀螺",
+    "FISH DISH": "鲜鱼料理",
+    "FLATGILL": "扁鳃鱼",
+    "FLOUR": "面粉",
+    "FOREST": "森林秘境",
+    "FOREST FUNGI STEW": "森林菌菇炖",
+    "FORK": "小恶魔叉",
+    "FOXY": "小狐狸玩偶",
+    "FRAME": "画框客厅",
+    "FRESH SALAD": "鲜脆沙拉",
+    "FROOTIES": "水果头饰",
+    "FUN:": "快乐值：",
+    "FUTURA": "未来风大厅",
+    "FUTURA SOFA": "未来风沙发",
+    "Farm-to-table Chef": "田园大厨",
+    "Favorite food:": "最爱的食物：",
+    "Favorite treat:": "最爱的零食：",
+    "Favorites": "最爱",
+    "Feed": "喂食",
+    "Feed your pet animal": "喂养后院小动物",
+    "Feeding": "饮食",
+    "Feeling a bit sick!": "感觉有点不舒服……",
+    "Feeling like a cloud. Soft and fluffy. #CloudVibes": "今天软绵绵、蓬松松的，像一朵小云彩！#云朵心情",
+    "Find a park friend": "在公园结交新朋友",
+    "Finish with more than 90% collection in the Fruit Collector game 5 times!": "在《摘水果大作战》中以超过 90% 收集率通关 5 次！",
+    "Fishing": "去钓鱼",
+    "Fishing Pond": "钓鱼塘",
+    "Fishing mechanic": "全新钓鱼玩法",
+    "Flagbearer": "旗手标兵",
+    "Flip Cards": "翻牌找星",
+    "Food": "食物",
+    "Forecast: Bright Days Ahead!": "天气预报：前方阳光灿烂！",
+    "Forecast: Bright future awaits you!": "未来气象：美好前程在前方等你！",
+    "Forecast: Healing and Happiness Are On the Horizon!": "晴雨预测：治愈与欢喜已在天边升起！",
+    "Forecast: You’re Destined for Greatness!": "运势预测：精彩未来正为你展开！",
+    "Fortune Teller": "占卜屋",
+    "Found a crumb, feels like a feast! #TinyTreats": "捡到一小块面包屑，简直像吃了一顿大餐！#小小美味",
+    "Found a ladybug! So lucky. #LuckyDay": "碰到一只七星瓢虫！今天运势肯定超好。#幸运日",
+    "Friend": "好友",
+    "Friendship": "亲密度",
+    "Front Page Story: You Are Loved More Than You Know!": "头版故事：你被爱着的程度远超想象！",
+    "Front Page: Happiness Found in Your Smile!": "头版聚焦：你的笑容里藏着快乐秘诀！",
+    "Front Page: You’re Stronger Than You Think!": "头版头条：你比自己想象的更强大！",
+    "Fruit Sweeper": "摘果达人",
+    "Fulfill your pet's want": "满足宠物心愿",
+    "Fun": "快乐值",
+    "Fun need drops slower.": "快乐值下降得更慢。",
+    "Fun need drops way faster.": "快乐值下降得更快。",
+    "Futura Sofa": "未来风沙发",
+    "GIRL DOLL": "女孩玩偶",
+    "GOLDEN FISH": "金鱼",
+    "GOTHIC": "哥特大厅",
+    "GOTHIC BATHROOM": "哥特浴室",
+    "GOTHIC BOOKCASE": "哥特书架",
+    "GOTHIC CHAIR": "哥特座椅",
+    "GOTHIC DOLL": "哥特人偶",
+    "GOTHIC HAT": "哥特礼帽",
+    "GOTHIC KITCHEN": "哥特厨房",
+    "GOTHIC STATUE": "哥特雕像",
+    "GOTHIC VASE": "哥特花瓶",
+    "GREEN TULIP": "绿郁金香",
+    "GRIMOIRE": "魔法书",
+    "GROWN": "已成熟",
+    "GROWS IN:": "成熟倒计时：",
+    "Game Center": "游戏厅",
+    "Gamer": "游戏玩家",
+    "Garden": "花园",
+    "Gathering": "材料采集",
+    "Germ Guardian": "抗病卫士",
+    "Get ingredients via": "可通过",
+    "Get ingredients via <b>gardening</b>, <b>fishing</b>, and <b>market</b> shopping": "可通过 <b>园艺种植</b>、<b>钓鱼</b> 和 <b>集市</b> 获取食材",
+    "Get ingredients via gardening, fishing, and market shopping": "可通过种菜、钓鱼和逛集市获取食材",
+    "Gets a huge happiness boost from buying stuff.": "买东西时快乐值会大幅飙升。",
+    "Gets sick way less often.": "极少生病。",
+    "Gift": "礼物",
+    "Gift Divinity": "赐予神性",
+    "Giftspreader": "送礼大使",
+    "Girl Doll": "女孩玩偶",
+    "Give 5 gifts to your friends": "给好友送出 5 份礼物",
+    "Give gift to a friend": "给好友送礼",
+    "Go on successful dates but don't propose!": "约会大获成功却偏不求婚！",
+    "Go to coffee shop": "逛咖啡店",
+    "Go to movies": "看电影",
+    "Go to restaurant": "去下馆子",
+    "Go to starlight disco": "星光迪斯科",
+    "Go to the restaurant": "去餐厅用餐",
+    "Go!": "开始！",
+    "Good News Today: Happiness Found in Every Small Moment!": "今日喜讯：每个小瞬间里都藏着幸福！",
+    "Gothic Bookcase": "哥特书架",
+    "Gothic Chair": "哥特座椅",
+    "Gothic Doll": "哥特人偶",
+    "Gothic Statue": "哥特雕像",
+    "Gothic Vase": "哥特花瓶",
+    "Grant Wish": "实现心愿",
+    "Great Guesser": "神算子",
+    "Grumpy": "暴躁脾气",
+    "Guess the food's name from its silhouette!": "根据剪影猜出食物的名字！",
+    "HAMBURGER": "汉堡",
+    "HEALTH:": "健康：",
+    "HEART BEEF": "爱心牛排",
+    "HEPHASTO": "赫菲斯托花",
+    "HOT POT": "火锅",
+    "HUNGER:": "饱食度：",
+    "Haggler": "砍价王",
+    "Hang out": "一起玩",
+    "Happiness:": "开心度：",
+    "Happy Birthday!": "生日快乐！",
+    "Happy Xmas!": "圣诞快乐！",
+    "Hard Worker": "劳模",
+    "Has a chance of creating more food when cooking.": "做饭时有几率多做出一份。",
+    "Has a chance to get more rewards from winning mini-games.": "赢得小游戏时有机会获得更多奖励。",
+    "Has a very high chance of succeeding on dates and can go on dates with anyone even if their friendship is not high.": "约会成功率超高，就算亲密度不高也能邀约成功。",
+    "Has chance of saving some money when spending it.": "花钱时有一定几率省下一笔。",
+    "Has harder time building up friendships and is unlikely they want to visit friends.": "交友比较慢，不太愿意主动去拜访朋友。",
+    "Has harder time learning in class.": "上课时学东西比较吃力。",
+    "Have a chance to get more drops when harvesting plants.": "收获作物时有几率掉落更多果实。",
+    "Have sleepover": "开睡衣派对",
+    "Have your pets go to the toilet 5 times": "让宠物自己上厕所 5 次",
+    "Headline Scoop: You Have a Light That Guides Others!": "独家猛料：你自带能照亮他人的小太阳！",
+    "Headline Spotlight: Your Efforts Matter More Than You Realize!": "头条特写：你的付出比你以为的更有分量！",
+    "Headline Update: Confidence Soars Across the Region!": "头条更新：全城自信指数节节飙升！",
+    "Heartbreaker": "负心汉",
+    "Here you will be able to view and change into characters from your installed mods.": "在这里可以查看并切换成已安装模组中的角色。",
+    "Here you will be able to view and change into characters from your installed mods. You can change back any time, but please backup your save file before continuing.": "在这里可以查看并切换成已安装模组中的角色。你可以随时变回原样，但继续前请务必先备份存档。",
+    "Here you'll be able to copy your unique save code and continue your playthrough on another device": "在这里可以复制你的专属存档码，方便在其他设备上继续游玩",
+    "Hi!": "嗨！",
+    "High enough": "足够高的",
+    "Higher!": "猜低了，再大一点！",
+    "Home": "回家",
+    "Homeworld Getaways": "母星度假",
+    "Hospital": "医院",
+    "How many?": "要做几份？",
+    "Hubchi": "Hubchi",
+    "Hubchi is an online hub for players to interact with each other and win rewards!": "Hubchi 是玩家们交流互动、赢取奖励的线上广场！",
+    "Hunger": "饱食度",
+    "Hunger need drops slower.": "饱食度下降得更慢。",
+    "Hunger need drops way faster.": "饱食度下降得更快。",
+    "I tried to read your letter but I couldn't understand it at all. The words were all jumbled up. Have you not written a letter before? Please try again.": "我试着读了你的信，可完全没看懂……字句全都乱成一团了。难道你之前没写过信吗？下次再认真试试吧！",
+    "I'm alone": "只有我一个人",
+    "I'm not them": "我不是它",
+    "I've sent you a gift, hope you like!": "我还给你寄了份小礼物，希望你喜欢！",
+    "If you're enjoying the game, please consider rating it on Itch. Your feedback makes a huge difference and helps us a lot!": "如果你喜欢这款游戏，欢迎去 Itch 平台给个评分！你的每一条反馈对我们都意义非凡！",
+    "Immortal": "永生不朽",
+    "Import": "导入存档",
+    "Improvements and bugfixes": "体验优化与问题修复",
+    "In a heartwarming story, we’ve discovered a true gem (you!) spreading kindness everywhere!": "在一则暖心报道中，我们发现了真正的宝藏（没错就是你！），正在把善意带到每个角落！",
+    "In a world that can feel overwhelming, your courage to be yourself is truly inspiring. Thank you for being you.": "在这个偶尔有些喧嚣的世界里，勇敢做自己的你格外动人。谢谢你一直做自己。",
+    "In a world that needs more love, your compassion is a gift that changes lives. Never underestimate its power.": "在这个渴望温情的世界里，你的同理心是一份能改变他人的珍贵礼物，永远别小看它。",
+    "Incorrect": "答错啦",
+    "Increases the amount of harvests in the garden.": "增加花园每次收获的数量。",
+    "Increases the amount the plants stay hydrated by 3 hours.": "让植物保持湿润的时间延长 3 小时。",
+    "Increases the time before the plants start dying without water by 8 hours.": "让植物缺水后到枯萎前的存活时间延长 8 小时。",
+    "Independent": "独立派",
+    "Information": "宠物信息",
+    "Insiders predict that your dedication and effort will lead to amazing accomplishments. Stay on course!": "业内人士预测，你的用心与坚持即将换来惊艳的收获，稳住节奏继续冲！",
+    "Interact with online players": "与线上玩家互动",
+    "Interior Designer": "室内设计师",
+    "Introvert": "内向怕生",
+    "Invalid code": "无效的兑换码",
+    "Invalid friend code!": "无效的好友代码！",
+    "Invite a friend over": "邀请好友来做客",
+    "Iron Bladder": "铁膀胱",
+    "Is more reactive to having their needs not met.": "需求没满足时反应会更剧烈。",
+    "It is certain.": "那是肯定的。",
+    "It is decidedly so.": "毫无疑问就是如此。",
+    "Items": "玩具",
+    "It’s okay to have tough days, but remember, your resilience has carried you through so much already. Keep believing in yourself.": "遇到低落的日子也很正常，但别忘了，你一路走来已经跨过了这么多难关。继续相信自己！",
+    "I’m a leaf warrior! #LeafBattle": "本宝就是树叶勇者！#落叶决斗",
+    "I’m just better! #gaming": "操作就是这么丝滑！#游戏王者",
+    "JELLY": "果冻",
+    "Join us for early sneak peeks at upcoming features, interact with our community, and more!": "抢先查看新功能预告，与玩家小伙伴一起交流互动！",
+    "Joy is all around, and it’s all thanks to our reader’s incredible attitude. Keep shining!": "快乐其实无处不在，这一切都归功于我们读者棒极了的心态。继续发光吧！",
+    "Jump at the perfect time to avoid touching the rope!": "抓准时机起跳，别碰到绳子！",
+    "Jumping puddles! Let’s get wet. #PuddleJump": "踩水坑喽！溅一身水才够爽！#雨天踩水",
+    "KILMARI": "基尔马里草",
+    "KING BURGER": "巨无霸汉堡",
+    "KINGS CROWN": "国王金冠",
+    "KINGS ROD": "国王权杖",
+    "KOLUCHE": "克鲁切饼",
+    "KUCHICE": "酷奇冰",
+    "LASAGNA": "千层面",
+    "LEMONADE": "柠檬水",
+    "LETTUCE": "生菜",
+    "LIFE ESSENCE": "生命精华",
+    "LITE SOFA": "轻盈沙发",
+    "LITE STAND": "轻盈边桌",
+    "LOGIC SKILL POTION": "逻辑力药水",
+    "LOLLIPOP": "棒棒糖",
+    "LOVELY SALAD": "爱心沙拉",
+    "LUCRIOS": "卢克里奥斯花",
+    "LUNCHBOX": "便当盒",
+    "Latest Buzz: You’re the Talk of the Town!": "热议焦点：全城都在夸赞你！",
+    "Leaf boat ride! Best day ever. #LeafBoat": "坐着小树叶船漂流！史上最棒的一天！#树叶小船",
+    "Leaf fell on me. Guess I’m a tree now! #TreeLife": "一片叶子掉在我脑袋上，看来我现在是一棵小树了！#变身小树",
+    "Leafblower": "清扫达人",
+    "Legendary Fisherman": "传说钓手",
+    "Less than a second": "不到 1 秒",
+    "Let's see...": "让我检查一下……",
+    "Life isn’t a race, and every step you take is part of your unique story. You’re on the right path, trust yourself.": "生活不是百米冲刺，每一步都在拼出专属于你的独特故事。方向很对，相信自己吧。",
+    "Light Eater": "小鸟胃",
+    "Lite Sofa": "轻盈沙发",
+    "Lite Stand": "轻盈边桌",
+    "Loading...": "加载中...",
+    "Local shops are slashing prices for today only. Don't miss out on huge savings! Check them out and save big!": "本地商店今日全场限时大降价！机会难得，快去逛逛省大钱吧！",
+    "Logic": "逻辑力",
+    "Logical": "逻辑鬼才",
+    "Looking for a cute #headband!": "想挑一款可可爱爱的 #发带 ！",
+    "Lost again! Done with gaming. #hategaming": "又输了！退游退游不玩了！#游戏真让人头秃",
+    "Lost in a grass maze. Tall blades everywhere! #GrassAdventures": "在草丛迷宫里迷路啦，四周都是比我还高的绿叶！#草叶大冒险",
+    "Lower!": "猜高了，再小一点！",
+    "Lucky": "幸运星",
+    "Lucky Ticket": "幸运刮刮卡",
+    "MAGAZINE": "杂志",
+    "MEAT": "鲜肉",
+    "MEATBALLS": "肉丸",
+    "MEDICINE": "药水",
+    "MELODYWICH": "旋律三明治",
+    "MELROSIAN": "梅洛斯鱼",
+    "MICROPHONE": "麦克风",
+    "MILK": "牛奶",
+    "MINI BAND": "迷你发带",
+    "MONSTER": "怪兽巢穴",
+    "MONSTER HANDS": "怪兽爪",
+    "MONSTER WINGS": "怪兽双翼",
+    "MUSH-BATHROOM": "蘑菇浴室",
+    "MUSH-KITCHEN": "蘑菇厨房",
+    "MUSH-ROOM": "蘑菇屋",
+    "MUSHROOM": "蘑菇",
+    "MUSHROOM COUCH": "蘑菇沙发",
+    "MUSHROOM LAMP": "蘑菇台灯",
+    "MUSHROOM POT": "蘑菇花盆",
+    "MUSHROOM SOUP": "蘑菇汤",
+    "MUSIC PLAYER": "音乐播放器",
+    "Make sure to backup your progress regularly to prevent progress loses.": "记得定期备份存档，以免游玩进度丢失。",
+    "Makes plants grow faster.": "让植物长得更快。",
+    "Mall": "购物中心",
+    "Mall NPC": "商场路人",
+    "Manual Save": "手动存档",
+    "Market": "集市",
+    "Market day! #shopping": "赶集日出发！#买买买",
+    "Marry off your pets 5 times": "带宠物结婚 5 次",
+    "Master of the Fluff": "洗护大师",
+    "Memorize the sequence of crops as they appear!": "记住作物依次出现的顺序！",
+    "Memory Maestro": "记忆大师",
+    "Merry Christmas!": "圣诞快乐！",
+    "Met a squirrel today. Best friends now! #SquirrelSquad": "今天认识了一只小松鼠，我们已经成铁哥们了！#松鼠小分队",
+    "Missions": "每日任务",
+    "Modded": "模组",
+    "Mods:": "模组开关：",
+    "Money": "金币",
+    "Money Catcher": "捞金能手",
+    "Money Saver": "省钱小能手",
+    "Most likely.": "十有八九会这样。",
+    "Mushroom Couch": "蘑菇沙发",
+    "Mushroom Lamp": "蘑菇台灯",
+    "Mushroom Pot": "蘑菇花盆",
+    "My reply is no.": "我的回答是：不行。",
+    "My sources say no.": "消息灵通人士说不行。",
+    "NAUTICAL": "航海浴室",
+    "NOODLES": "面条",
+    "NOT EQUIPPED": "未佩戴",
+    "NUTS": "坚果",
+    "Name your new egg:": "给你的新宠物蛋起个名字：",
+    "Nap in a matchbox bed. So cozy! #SmallDreams": "蜷在火柴盒小床里打个盹，好暖和！#小小美梦",
+    "Natural Chef": "天才大厨",
+    "Nazotchi": "谜之吉",
+    "Needs drop faster while you are away.": "你离线期间需求下降得更快。",
+    "Needs drop slower while you are away.": "你离线期间需求下降得更慢。",
+    "Never misbehaves.": "从不捣蛋闹脾气。",
+    "New update is available!": "发现新版本更新！",
+    "New!": "新!",
+    "News: Your Journey is Full of Promise!": "专题快讯：你的旅途充满无限可能！",
+    "Next Evolution": "下次进化预测",
+    "No": "否",
+    "No active buffs": "暂无生效增益",
+    "No garden buffs": "暂无花园增益",
+    "No ingredients available": "暂无可用食材",
+    "No mods installed": "暂未安装模组",
+    "No money...?": "兜比脸还干净……？",
+    "Not feeling too good... #tummyache": "感觉不太妙…… #肚子痛",
+    "OCTOPUS": "章鱼厨房",
+    "ORANGE CARP": "橙鲤鱼",
+    "ORANGE CHAIR": "橙色座椅",
+    "ORANGE JUICE": "橙汁",
+    "ORANGE TULIP": "橙郁金香",
+    "OUT OF STOCK": "已售罄",
+    "OWNED": "已拥有",
+    "OYSTER SEAFOOD": "生蚝海鲜",
+    "Off": "关闭",
+    "Office Work": "办公室打工",
+    "Office Worker": "白领职员",
+    "Official School Invitation": "正式入学通知书",
+    "Official declarations state that your presence brightens even the dullest moments. Thank you for being you!": "官方特此声明，哪怕再平淡的时刻也会因为你的到来而明亮起来。谢谢你成为这样美好的你！",
+    "Officials have recognized an extraordinary individual for their courage and kindness, congratulations to you!": "官方正式表彰了一位兼具勇气与温柔的非凡伙伴，恭喜你！",
+    "Offspring with ...": "查看与好友的后代……",
+    "Ok": "好的",
+    "Ok, I copied": "好的，我复制好了",
+    "On": "开启",
+    "Open": "打开",
+    "Orange Chair": "橙色座椅",
+    "Order": "下单",
+    "Order something on Snapmeal": "在闪食外卖点一单",
+    "Order!": "下单！",
+    "Our newsroom agrees, you’re doing incredible things and deserve the spotlight. Shine on!": "编辑部全员一致认为，你的表现实在太棒了，这束聚光灯非你莫属！",
+    "Our sources confirm that someone very special (you!) is making the world a better place just by being themselves.": "本报线人证实，有一位非常特别的伙伴（就是你！）仅仅凭借做自己，就让这个世界变得更美好了。",
+    "Outlook good.": "前景一片光明。",
+    "Outlook not so good.": "情况看起来不太妙。",
+    "Overworld Entrance": "返回地面",
+    "PALOODEH": "冰粉甜露",
+    "PANCAKES": "松饼",
+    "PASTER": "意大利面",
+    "PEACH": "桃子",
+    "PEACHY": "蜜桃卧室",
+    "PEACHY POT": "蜜桃花盆",
+    "PEACHY SOFA": "蜜桃沙发",
+    "PIE": "馅饼",
+    "PINK FAN": "粉色风扇",
+    "PINK PILLOW PILE": "粉色抱枕堆",
+    "PINK SOFA": "粉色沙发",
+    "PIZZA": "披萨",
+    "PLAIN": "简约浴室",
+    "POLFISH": "波尔鱼",
+    "POTATO": "土豆",
+    "POTATO SOUP": "土豆浓汤",
+    "POTION OF AGING UP": "成长药水",
+    "POTION OF FULFILLMENT": "满足药水",
+    "POTION OF MISBEHAVING": "淘气药水",
+    "POTION OF NEGLECT": "疏忽药水",
+    "POTION OF NOTHINGNESS": "虚无药水",
+    "POTION OF WELL BEHAVING": "乖巧药水",
+    "PRINCESS": "公主房",
+    "PUMPKIN": "南瓜",
+    "PUNKFISH": "朋克鱼",
+    "PURPLE HEADPHONES": "紫色耳机",
+    "PURPLE TULIP": "紫郁金香",
+    "PUZZLEWICH": "拼图三明治",
+    "Park": "公园",
+    "Pat your pet": "抚摸宠物",
+    "Pat! Pat! Pat!": "摸摸狂魔",
+    "Patchy": "斑驳落叶",
+    "Peachy Pot": "蜜桃花盆",
+    "Peachy Sofa": "蜜桃沙发",
+    "Perfect Imitator": "完美模仿者",
+    "Perpetually sad.": "总是闷闷不乐。",
+    "Personal Feature: You’re Exactly Where You Need to Be!": "人物专访：你正处在最合适的节拍上！",
+    "Personality": "性格",
+    "Pet your buddy a lot!": "多多抚摸你的小伙伴吧！",
+    "Phone": "手机",
+    "Pickup as many fruits as you can before the timer runs out!": "在时间结束前尽可能多地接住水果！",
+    "Pink Fan": "粉色风扇",
+    "Pink Pillow Pile": "粉色抱枕堆",
+    "Pink Sofa": "粉色沙发",
+    "Place curse": "降下诅咒",
+    "Place food": "放置诱饵食物",
+    "Place up to 5 furniture items of your choosing in customizable rooms.": "在自由装修房间中，最多可摆放 5 件自选家具。",
+    "Placing food out may attract new animals!": "在后院放置食物可以吸引新的小动物前来！",
+    "Plant": "种植",
+    "Plant something in the garden": "在花园种下植物",
+    "Play": "玩耍",
+    "Play Burnout": "厌玩症",
+    "Play with an item": "和玩具玩耍",
+    "Play with your pet animal": "陪后院小动物玩耍",
+    "Played hide and seek with parents! #TinyGames": "跟爸爸妈妈玩了捉迷藏！#童年游戏",
+    "Please backup your save before installing mods.": "安装模组前请先备份存档。",
+    "Please enter a valid username.": "请输入有效的用户名。",
+    "Please make sure they show up to their classes every day, no skipping!": "请务必督促它每天按时来上课，不要逃课哦！",
+    "Plenty Harvest": "丰收福星",
+    "Post Bottom Text": "动态配文",
+    "Post Header": "动态标题",
+    "Post Office": "邮局",
+    "Potty-trained": "会自己上厕所",
+    "Pre-furnished": "精装套间",
+    "Prices too high! #whatisthis": "这价格也太贵了吧！#钱包在哭泣",
+    "Prize Giver": "神秘派奖员",
+    "Proper": "乖宝宝",
+    "Public Announcement: You Make Every Day Better!": "全镇公告：你的存在让每一天都更美好！",
+    "Public Notice: Bravery and Kindness Recognized!": "公开嘉奖：勇气与善良获全城点赞！",
+    "Purchase": "购买",
+    "QUICHE": "咸派",
+    "RACE CAR MINI BED": "赛车小床",
+    "RAINBOW": "彩虹",
+    "RAINBOW CAKE": "彩虹蛋糕",
+    "RAINBOW HAT": "彩虹帽",
+    "RATTLE": "摇铃",
+    "RED BOWOL": "红润盖饭",
+    "RED TULIP": "红郁金香",
+    "RET TV": "复古电视",
+    "RETROBOY": "复古掌机",
+    "REVIVER HOOD": "幽灵兜帽",
+    "RICE": "大米",
+    "RICE BALL": "饭团",
+    "ROASTED SWEET POTATOES": "烤红薯",
+    "ROBOTTY": "小机器人",
+    "RUBICUBE": "魔方",
+    "Race Car Mini Bed": "赛车小床",
+    "Reach max endurance skill!": "将耐力技能练到满级！",
+    "Reach max expression skill!": "将表现力技能练到满级！",
+    "Reach max logic skill!": "将逻辑力技能练到满级！",
+    "Readers report sightings of you achieving amazing things! The community is cheering you on!": "热心读者纷纷目击到你完成了了不起的事！整个小镇都在为你欢呼！",
+    "Recent studies reveal that strength and courage shine brightly in our favorite reader. Keep going!": "最新研究表明，我们最喜爱的读者身上正闪耀着坚强与勇气的光芒。加油，继续向前！",
+    "Redecor your room": "重新装修一次房间",
+    "Refresh": "立即刷新",
+    "Refreshing...": "正在刷新……",
+    "Relax in nebula spa": "星云水疗",
+    "Release": "放归自然",
+    "Reload": "重新加载",
+    "Remember the order the blocks light up, and recreate it when the light turns on!": "记住方块亮起的顺序，亮灯后按顺序还原出来！",
+    "Replace food": "更换诱饵食物",
+    "Replenish rates for different stats:": "各项数值恢复量：",
+    "Reply hazy, try again.": "信号模糊，再问一次试试。",
+    "Reports confirm that your efforts bring light and love to everyone around you. Keep shining!": "可靠报道称，你的用心为身边的每位伙伴带来了温暖与光芒，继续闪耀吧！",
+    "Reports indicate that your actions are filling the world with kindness and positivity. Keep it up!": "多方报道显示，你的一举一动正在让世界洋溢着善意与元气，继续保持！",
+    "Requires high Endurance skill": "需要较高的耐力技能",
+    "Requires high Logic skill": "需要较高的逻辑力技能",
+    "Resilient": "意志如钢",
+    "Restaurant": "餐厅",
+    "Restless": "夜猫子",
+    "Ret TV": "复古电视",
+    "Return": "返回地面",
+    "Revived": "已复活过",
+    "Rewards": "奖励商店",
+    "Rewards!": "可领奖!",
+    "Rod Rush Pro": "甩竿高手",
+    "Romantic": "浪漫主义者",
+    "S-SPECIAL DISH": "S级特制料理",
+    "SAMBOOSEH": "炸三角饺",
+    "SANTA CAKE": "圣诞蛋糕",
+    "SANTA HAT": "圣诞帽",
+    "SCOPED ICECREAM": "勺挖冰淇淋",
+    "SEAFLOOR": "海底世界",
+    "SEAFLOOR SOFA": "海底沙发",
+    "SECRETARY": "秘书眼镜",
+    "SIL": "银丝鱼",
+    "SILKY (SKY)": "丝柔秘境（晴空）",
+    "SILKY RETREAT": "丝柔秘境",
+    "SKATE": "滑板",
+    "SKY BREAD": "云朵面包",
+    "SLEEP REPLACEMENT": "清醒剂",
+    "SLEEP:": "睡眠：",
+    "SMALL PUMPKIN": "小南瓜",
+    "SMARTPHONE": "智能手机",
+    "SNACKFIN": "鱼鳍脆饼",
+    "SNACKS AND BITS": "什锦小零嘴",
+    "SPAGHETTI": "番茄意面",
+    "SPICY DRAGON POT": "麻辣龙锅",
+    "SPOOKANDY": "幽灵糖",
+    "SPOOKY TREE": "幽灵枯树",
+    "SPOTTED GILL": "斑点鳃鱼",
+    "SQUARE FISH": "方块鱼",
+    "STAR NUGGIES": "星星鸡块",
+    "STIR VEGGIES": "炒时蔬",
+    "STRAWBERRY DONUT": "草莓甜甜圈",
+    "STRAWBERRY ICECREAM": "草莓冰淇淋",
+    "STRAWBERRY PIE": "草莓派",
+    "STUFFED PUMPKIN": "酿南瓜",
+    "STY TABLE": "简约小桌",
+    "SUGAR": "白糖",
+    "SUN LAMP": "太阳落地灯",
+    "SUNNY SAVORY SOUP": "暖阳咸香汤",
+    "SUSHI": "寿司",
+    "SUSHI SET": "寿司拼盘",
+    "SWEET PERCULA": "甜心小丑鱼",
+    "SWEET POTATO": "红薯",
+    "SWEET RAINBOW": "甜蜜彩虹",
+    "SWEETBREAD": "甜面包",
+    "Save code copied!": "存档代码已复制！",
+    "Saved!": "已保存！",
+    "Scare": "吓唬",
+    "School": "学校",
+    "School Administration": "学校教务处",
+    "School Teacher": "学校老师",
+    "Scratch a lucky ticket": "刮一张幸运彩票",
+    "Seafloor Sofa": "海底沙发",
+    "Search": "搜索",
+    "Season:": "当前季节：",
+    "Select the generation": "选择世代",
+    "Self-Cleaning": "爱干净",
+    "Sell": "出售",
+    "Sells food for more money.": "出售食物时能卖出更高的价钱。",
+    "Send": "发送",
+    "Send letter": "寄信",
+    "Send letter at post office": "去邮局写信",
+    "Serial Marrier": "婚礼专业户",
+    "Set": "设为当前",
+    "Set this as main character?": "要将此角色设为主角形象吗？",
+    "Set your username": "设置你的用户名",
+    "Settings": "设置",
+    "Shared a berry with an ant. #BerryFeast": "和小蚂蚁分着吃了一颗甜浆果。#浆果大餐",
+    "Shell Settings": "机身外壳设置",
+    "Shell background set": "机身壳面已更换",
+    "Shells": "贝壳",
+    "Shop": "商店",
+    "Shop stock changes daily, so check back often for new offers!": "商店货架每天都会刷新，记得常来看看有没有心仪的新货！",
+    "Shopaholic": "购物狂",
+    "Sightsee-er": "观光客",
+    "Signs point to yes.": "种种迹象都说是。",
+    "Skipping Rope": "跳绳",
+    "Sleep": "睡眠",
+    "Sleep need drops slower.": "睡眠下降得更慢。",
+    "Sleep need drops way faster.": "睡眠下降得更快。",
+    "Sleeping Hours": "作息时间设置",
+    "Slide each piece into the correct position to complete the picture!": "滑动方块把图片拼完整！",
+    "Slide your finger across screen to pet": "在屏幕上滑动手指即可抚摸宠物",
+    "Slow Learner": "慢半拍",
+    "Small Pumpkin": "小南瓜",
+    "Snacks": "零食",
+    "Snapmeal": "闪食外卖",
+    "Snowy Stars": "雪夜星辰",
+    "Something went wrong when trying to initialize the load system.": "初始化存档加载系统时出了点问题。",
+    "Something went wrong!": "出错了！",
+    "Sometimes it’s easy to forget, but you are deeply valued and appreciated by those around you. Don’t ever doubt it.": "忙碌时也许会忘记，但身边的人其实都非常珍惜与喜爱你，千万别怀疑这一点。",
+    "Sorry but Snapmeal is out of operation today! Please comeback tomorrow!": "抱歉，闪食外卖今天暂停营业！明天再来点餐吧！",
+    "Sources confirm that your hard work and self-belief are inspiring everyone around you!": "多方消息确认，你的努力和自信正默默鼓舞着身边的每一个伙伴！",
+    "Special Report: Your Kind Heart Makes Life Better!": "专题报道：因为你的热心肠，生活变得更温柔！",
+    "Special Report: You’re the Star of Today’s Story!": "特别报道：你就是今天故事里的主角！",
+    "Spooky Tree": "幽灵枯树",
+    "Spotlight: Your Actions Make the World Shine!": "焦点时刻：你的行动点亮了整个世界！",
+    "Stand Work": "摆摊打工",
+    "Stand Worker": "小摊贩",
+    "Standard Chest": "普通宝箱",
+    "Stargazing tonight. Wishes everywhere! #StarrySky": "今晚仰望满天繁星，到处都是许愿流星！#星空漫游",
+    "Starry": "星空",
+    "Start": "开始",
+    "Start writing by selecting words ...": "点击下方的词汇开始写信吧……",
+    "Stop fishing?": "要停止钓鱼吗？",
+    "Stop sliding for a few seconds to stop petting": "停止滑动几秒即可结束抚摸",
+    "Stop the pointer at the perfect time!": "在最佳时机按下按钮停住指针！",
+    "Strawberry": "草莓",
+    "Stuff": "物品与装扮",
+    "Sty Table": "简约小桌",
+    "Success!": "成功！",
+    "Successfully cook 10 food items using harvests!": "用收获的食材成功烹饪 10 道食物！",
+    "Successfully cook 10 food items using the camera!": "用相机拍照成功烹饪 10 道食物！",
+    "Suggestion sent!": "建议已发送！",
+    "Sun Lamp": "太阳落地灯",
+    "Syncing is now done automatically when entering Hubchi, this option will be removed later.": "现在每次进入 Hubchi 时都会自动同步，此选项之后会移除。",
+    "TACOS": "玉米卷",
+    "TAKOYAKI": "章鱼小丸子",
+    "TELESUSHI": "幻光寿司",
+    "TETROCANA": "泰特罗卡纳花",
+    "TILTED FEDORA": "斜戴礼帽",
+    "TOAD FISH": "蟾蜍鱼",
+    "TOASTED MARSHMALLOWS": "烤棉花糖",
+    "TOMATO": "番茄",
+    "TV HEAD": "电视头套",
+    "Take a vacation!": "去度一次假吧！",
+    "Take it one day at a time. The tough moments are only temporary, and better days are just around the corner.": "一天一天慢慢来就好，难熬的时刻只是暂时的，更好的日子就在转角等着你。",
+    "Tamaweb": "Tamaweb",
+    "Thanks for ordering! Your order will arrive shortly!": "感谢下单！你的外卖马上就送到！",
+    "Thanks to your warmth and cheer, today is officially better! Spread those good vibes!": "多亏了你的温暖与笑脸，今天正式变成超级棒的一天！继续传递好心情吧！",
+    "The + symbol represents the drop chance for each entry. The more + symbols, the higher the chance of that item dropping.": "+ 号越多，代表该物品的掉落概率越高。",
+    "The Collective": "宠物协会",
+    "The Exorcist": "驱魔师",
+    "The food has been placed! Check back in a few hours to see if you've gotten a visitor!": "食物放好啦！过几个小时回来看看有没有小动物光顾吧！",
+    "The food you placed out earlier is gone. Unfortunately, its visitor chose not to stay this time, maybe you'll meet them next time!": "之前放在外面的食物不见了。很遗憾，这次的小家伙没有留下来，下次说不定能留住它！",
+    "The future looks sunny and full of joy for our favorite reader! Keep smiling, good things are coming.": "在我们的头号读者眼前，未来正铺满阳光与欢笑！继续微笑吧，好事已经在路上了。",
+    "The kindness you’ve shown and the love you’ve shared are coming back to you. Be ready to receive them, you’ve earned it.": "你曾释放出的善意与爱，正在悄悄绕回你的身边。张开双臂迎接吧，这是你应得的！",
+    "The sky’s full of clouds. So dreamy. #CloudyDay": "天上飘满软绵绵的白云，好梦幻呀。#多云好心情",
+    "The stars align, pointing to a future filled with happiness and success for you. Keep going!": "繁星连成一线，预言你即将迎来满载快乐与成功的未来。勇敢往前走吧！",
+    "The way you think, feel, and express yourself makes the world richer. Your presence is a gift that can’t be replaced.": "你的思考、感受与表达让世界变得更丰富多彩，你的存在本身就是无可替代的礼物。",
+    "Their plants take a way longer time to die.": "种出来的植物坚持更久才枯萎。",
+    "There are no more social media posts, comeback later!": "暂时没有更多新动态了，晚点再来看看吧！",
+    "Think of a question, magic 8 ball shall answer...": "心里默念一个问题，神奇八号球会为你作答……",
+    "Thinker": "思想家",
+    "This family began on": "这个家族始于",
+    "This family has been running for": "这个家族已经历了",
+    "Ticket": "门票",
+    "Tilemaster": "拼图大师",
+    "Tiny Tank": "迷你膀胱",
+    "Tiny picnic in the grass. Life is good! #TinyPicnic": "在草地上铺开迷你野餐垫，小日子真惬意呀！#迷你野餐",
+    "Toggle": "切换",
+    "Toilet Master": "如厕大师",
+    "Top Story: You’re So Much Stronger Than You Feel Right Now!": "今日主推：你其实远比此刻感觉到的更坚强！",
+    "Top analysts predict that your hard work and positivity are paving the way for wonderful things ahead.": "顶级分析师一致看好你：眼下的努力与乐观，正在铺就通往美好明天的金光大道。",
+    "Track": "眼力追踪",
+    "Traits:": "性格与特质：",
+    "Treasurer": "恋物癖",
+    "Trick or Treat": "不给糖就捣蛋",
+    "Tried lifting a pebble, felt strong! #TinyStrength": "试着举起一颗小鹅卵石，感觉自己力大无穷！#小小力量",
+    "Try guessing the correct number!": "试着猜出正确数字吧！",
+    "Try to predict your opponents next stance and mimic them!": "预判对手接下来的朝向并模仿它！",
+    "Tune Practice": "音律练习",
+    "UID": "UID",
+    "UID is": "UID 是",
+    "Uncommon Chest": "稀有宝箱",
+    "Underworld Entrance": "幽冥入口",
+    "Unknown": "未知",
+    "Upload character": "上传角色",
+    "Upload your character to get access to hubchi!": "上传你的角色，即可进入 Hubchi 线上广场！",
+    "Uploading...": "上传中...",
+    "Use": "使用",
+    "Use the toilet": "去上厕所",
+    "Username is not valid. Please use A-Z letters and numbers.": "用户名无效，请只使用英文字母 A-Z 和数字。",
+    "Username not found": "未找到该用户",
+    "VALENTINE": "情人节小屋",
+    "VALENTINE BEAR": "情人节小熊",
+    "VALENTINE CAKE": "情人节蛋糕",
+    "VALENTINE CHAIR": "情人节座椅",
+    "VALENTINE GIFT": "情人节礼盒",
+    "VALENTINE HEART": "情人节爱心",
+    "VANILLA ICECREAM": "香草冰淇淋",
+    "VEGETABLES CUT": "切盘蔬菜",
+    "VEGGIE BURGER": "素食汉堡",
+    "VEGGIES BASKET": "鲜蔬篮",
+    "VEGGIES CURRY": "蔬菜咖喱",
+    "VEGGIES ROLL": "蔬菜卷",
+    "VEGGIES STEW": "炖时蔬",
+    "VEGGIESOUP": "蔬菜汤",
+    "VINTAGE": "复古厨房",
+    "VINTAGE CABINET": "复古橱柜",
+    "VINTAGE COUCH": "复古沙发",
+    "VINTAGE ORANGE": "复古橙调",
+    "VINTAGE PLANT": "复古绿植",
+    "Valentine Bear": "情人节小熊",
+    "Valentine Cake": "情人节蛋糕",
+    "Valentine Chair": "情人节座椅",
+    "Valentine Gift": "情人节礼盒",
+    "Valentine Heart": "情人节爱心",
+    "Very doubtful.": "可能性微乎其微。",
+    "View Error": "查看错误",
+    "Vintage Cabinet": "复古橱柜",
+    "Vintage Couch": "复古沙发",
+    "Vintage Plant": "复古绿植",
+    "Visit Hubchi": "前往 Hubchi 线上广场",
+    "Visit food festival": "逛美食节",
+    "Visit library": "逛图书馆",
+    "Visit museum": "参观博物馆",
+    "Visit the doctor": "去医院看病",
+    "Visit the mall": "去逛购物中心",
+    "Visit the market": "去逛集市",
+    "Visit theme park": "逛游乐园",
+    "Voracious Hunger": "大胃王",
+    "WATERMELON": "西瓜",
+    "WINGS": "小翅膀",
+    "WITCH HAT": "巫师帽",
+    "WOODEN": "原木小屋",
+    "WOODEN BOOKSHELF": "木质书架",
+    "WOODLAND HEADDRESS": "森林花冠",
+    "WOODLEATHER SOFA": "木革沙发",
+    "Wait for your egg to hatch": "耐心等待宠物蛋孵化吧",
+    "Wait...": "请稍等……",
+    "Wants to play mini-games more often and gets more fun from them.": "更常想玩小游戏，玩起来也更开心。",
+    "Water your garden plant": "给花园植物浇水",
+    "We have a Discord server!": "欢迎加入我们的 Discord 社区！",
+    "We see it, the way you keep moving forward, even when it’s hard. That strength is something to be proud of.": "我们都看在眼里——即使在不容易的时候，你依然在稳步前行。这份力量值得满满自豪。",
+    "Welcome!": "欢迎光临！",
+    "What can I get you?": "请问今天想吃点什么？",
+    "What food is that?": "这是什么食物？",
+    "When animals lose all happiness, they leave. Take better care of them!": "小动物开心度归零就会离开，记得好好照顾它们哦！",
+    "Where to hang out?": "要去哪里玩？",
+    "Where...?": "钱放哪儿去了……？",
+    "Which direction will your opponent turn?": "猜猜对手接下来会转向哪个方向？",
+    "Whisper": "耳语",
+    "Whispered a wish to a dandelion. #Wishes": "悄悄对着蒲公英许了个愿。#心愿风吹走",
+    "Why so poor??": "怎么这么穷啊？？",
+    "Will build up friendships way faster and is more likely to want to visit friends.": "交友速度大幅提升，而且更喜欢主动找朋友玩。",
+    "Win $125 in single game of Catch!": "在单局《接接乐》中赢取 $125！",
+    "Win at the game center": "在游戏厅获胜",
+    "Win in the Food knowledge game 20 times!": "在《美食猜猜猜》小游戏中获胜 20 次！",
+    "Win in the Guess The Number game 10 times!": "在《猜数字》小游戏中获胜 10 次！",
+    "Win in the Picture Puzzle game 5 times!": "在《拼图大挑战》小游戏中获胜 5 次！",
+    "Win with perfect score in Crop Match game 10 times!": "在《作物记忆》小游戏中满分通关 10 次！",
+    "Win with perfect score in Flags game 10 times!": "在《举旗大作战》小游戏中满分通关 10 次！",
+    "Win with perfect score in Leaves game 10 times!": "在《扫落叶》小游戏中满分通关 10 次！",
+    "Win with perfect score in Mimic game 10 times!": "在《模仿秀》小游戏中满分通关 10 次！",
+    "Win with perfect score in Pet Grooming game 10 times!": "在《宠物洗护》小游戏中满分通关 10 次！",
+    "Win with perfect score in Rod Rush game 10 times": "在《疾风甩竿》小游戏中满分通关 10 次",
+    "Winter": "寒冬",
+    "With a friend": "和好友一起",
+    "With every step, you’re creating an amazing story. Stay tuned for more greatness!": "每迈出一步，你都在书写超赞的新篇章。敬请期待更多精彩！",
+    "Without a doubt.": "毋庸置疑。",
+    "Won again! #ilovegaming": "又赢一局！#电子游戏真香",
+    "Wooden bookshelf": "木质书架",
+    "Woodleather Sofa": "木革沙发",
+    "Woooow!": "哇哦哦哦！",
+    "Work": "打工",
+    "Work for 10 shifts": "累计打工 10 次",
+    "Workaholic": "工作狂",
+    "Working takes real-time minutes , you can close the game while your pet is at work and come back later.": "打工消耗的是现实时间，期间可以关闭游戏，等时间到了再回来收工。",
+    "XIAO LONG BAO": "小笼包",
+    "YELLOW TULIP": "黄郁金香",
+    "Yes": "是",
+    "Yes, definitely.": "是的，绝对没错。",
+    "Yes.": "是的。",
+    "You": "你",
+    "You already own the this accessory!": "你已经拥有这件配饰了！",
+    "You already own the this furniture!": "你已经拥有这件家具了！",
+    "You already own the this room!": "你已经拥有这间房了！",
+    "You already own this accessory": "你已经拥有这件配饰了",
+    "You already own this room": "你已经拥有这间房了",
+    "You and": "你和",
+    "You are missing the following ingredient(s):": "还缺少以下食材：",
+    "You are...": "你现在的状况……",
+    "You can": "你可以",
+    "You can get buffs by adopting animals in the backyard!": "在后院收养小动物即可获得增益效果！",
+    "You can install the game as an app anytime from the settings": "你随时都可以从“设置”中将游戏安装为应用",
+    "You can join the server through Settings > Join Discord if you ever change your mind": "以后如果想加入，随时可以从“设置 > 加入 Discord”找到入口",
+    "You can only use this code once": "这个兑换码只能使用一次",
+    "You can sell special items (★) for more than the market price": "带有 ★ 标记的特制料理可以卖出比集市价更高的价钱！",
+    "You can't add yourself as a friend!": "不能把自己加为好友哦！",
+    "You cannot craft this accessory due to missing ingredients": "材料不足，无法制作这件配饰",
+    "You cannot craft this room due to missing ingredients": "材料不足，无法制作这间房",
+    "You don't have any accessories, purchase some from the mall": "你还没有任何配饰，去购物中心买点吧",
+    "You don't have any consumables, purchase some from the market": "你还没有任何食物或消耗品，去集市买点吧",
+    "You don't have any fish, catch some at the fishing pond": "你还没有任何鱼获，去钓鱼塘钓几条吧",
+    "You don't have any ingredients, purchase some from the market": "你还没有任何食材，去集市买点吧",
+    "You don't have any items, purchase some from the mall": "你还没有任何玩具，去购物中心买点吧",
+    "You don't have any seeds, purchase some from the market": "你还没有任何种子，去集市买点吧",
+    "You don't have enough energy to do this.": "精力不足，无法完成这个操作。",
+    "You don't own any furniture, purchase some from the mall": "你还没有任何家具，去购物中心买点吧",
+    "You don't remember what you were anxious about that day 3 years ago, you won't remember what you are anxious about now either.": "三年前某一天让你焦虑的事，现在早就忘得一干二净了吧；现在烦恼的事，将来也一样会烟消云散。",
+    "You have to unequip this accessory to be able to gift it.": "需要先卸下该配饰，才能作为礼物送出。",
+    "You may rely on it.": "尽管放心吧。",
+    "You might lose your progress if you continue!": "继续加载可能会导致部分进度丢失！",
+    "You poorer than me...": "你比我还穷……",
+    "You take 3 pictures to use as ingredients for your soup! after that, tap to stir until it's mixed!": "先拍 3 张照片当作熬汤食材！拍完后连续点击搅拌均匀吧！",
+    "Your animal(s) will be taken care of while you are away!": "你度假期间，小动物们也会被照顾得妥妥当当！",
+    "Your friend code has been copied to the clipboard!": "你的好友代码已复制到剪贴板！",
+    "Your friend must have uploaded their character to": "你的好友必须先将角色上传至",
+    "Your room came fully furnished. Would you like to remove the default furniture set and customize it?": "当前房间是精装配套家具，要移除默认家具并亲自自由布置吗？",
+    "Your username cannot have less than 5 characters.": "用户名不能少于 5 个字符。",
+    "Your username cannot have more than 18 characters.": "用户名不能超过 18 个字符。",
+    "Your's truly, th░. ..igi▓.l": "你忠实的，那░..数▓.端",
+    "Zodiac sign": "星座",
+    "___I'm alone___": "___只有我一个人___",
+    "___I'm not them___": "___我不是它___",
+    "___don't turn off the lights___": "___别关灯___",
+    "___help me___": "___救救我___",
+    "___it's cold here___": "___这里好冷___",
+    "___release me___": "___放我出去___",
+    "___something followed me___": "___有东西跟着我回来了___",
+    "___the others are watching___": "___其它的影子正在注视着___",
+    "___they never left___": "___它们从未离开___",
+    "___this body is wrong___": "___这具身体不对劲___",
+    "___we all come back wrong___": "___回来的早就不是原本的我们___",
+    "___why did you bring me back?___": "___为什么把我带回来？___",
+    "abandon": "放生离开",
+    "above 1": "1星以上的",
+    "abrasive": "尖酸刺耳的",
+    "accessories": "配饰",
+    "accessories+": "配饰+",
+    "accessory": "配饰",
+    "achievements": "成就",
+    "active": "已启用",
+    "active buffs": "生效增益",
+    "active!": "进行中!",
+    "add friend": "加好友",
+    "adult": "成年期",
+    "aging up+": "成长药水+",
+    "all done!": "搞定啦！",
+    "altruistic": "无私奉献的",
+    "and": "，而",
+    "and ends with": "，结尾为",
+    "and more!": "还有更多惊喜内容！",
+    "and ran for": "至今已延续了",
+    "angel": "天使",
+    "angel halo": "天使光环",
+    "angel wings": "天使之翼",
+    "angry bunny fish": "暴躁兔耳鱼",
+    "antenna fish": "天线鱼",
+    "appetite stim": "开胃剂",
+    "apply": "应用",
+    "aquarium": "水族箱",
+    "arcade": "街机厅",
+    "arrogant": "傲慢的",
+    "art by": "美术设计",
+    "as active pet": "设为当前宠物",
+    "ask!": "问一问！",
+    "astra": "星际大厅",
+    "auto": "自动",
+    "autumn": "秋季",
+    "azure": "天蓝",
+    "baby": "婴儿期",
+    "back": "返回",
+    "back color": "背景颜色",
+    "back pattern": "背景纹理",
+    "backup your save file": "备份存档文件",
+    "ball": "皮球",
+    "bamboo": "竹子",
+    "banana": "香蕉",
+    "barely had any time together!": "还没来得及好好相处呢！",
+    "bathe": "洗澡",
+    "bathroom": "浴室",
+    "battery low, need a nap!": "电量告急，该补个觉了！",
+    "bear": "泰迪熊",
+    "bear hat": "小熊帽",
+    "bedtime!": "该睡啦!",
+    "before continuing.": "后再继续。",
+    "belligerent": "好战挑衅的",
+    "benevolent": "仁慈的",
+    "bg music:": "背景音乐：",
+    "bites": "美食厨房",
+    "black": "暗夜黑",
+    "blue": "海洋蓝",
+    "blue tulip": "蓝郁金香",
+    "boastful": "吹嘘自大的",
+    "bouquet": "手捧花束",
+    "bowl of ramen": "拉面",
+    "bread": "面包",
+    "breadrolls": "小面包卷",
+    "brush teeth": "刷牙",
+    "bunny balloon": "兔兔气球",
+    "bunny burger": "兔兔汉堡",
+    "bunny fish": "兔耳鱼",
+    "bunny mooko": "兔兔慕斯奶",
+    "butter": "黄油",
+    "butter steak": "黄油牛排",
+    "buy accessories": "购买配饰",
+    "buy food": "购买主食",
+    "buy ingredients": "购买食材",
+    "buy items": "购买玩具",
+    "buy meds": "购买药物",
+    "buy seeds": "购买种子",
+    "buy snacks": "购买零食",
+    "cabbage": "卷心菜",
+    "callous": "冷漠无情的",
+    "camera": "拍照做饭",
+    "cancel": "取消",
+    "cappuccino": "卡布奇诺",
+    "car city": "汽车城",
+    "carrot": "胡萝卜",
+    "case sensitive": "区分大小写的",
+    "catch": "接接乐",
+    "change back any time": "随时变回原样",
+    "change character": "更换角色外观",
+    "change shell": "更换壳面背景",
+    "cheese": "芝士",
+    "cheese n breakfast": "芝士早餐拼盘",
+    "child": "幼儿期",
+    "chivalrous": "侠义温柔的",
+    "choco cake slice": "巧克力切片蛋糕",
+    "chocolate pie": "巧克力派",
+    "classic menu:": "经典主菜单：",
+    "clean room": "打扫房间",
+    "cloof": "克鲁夫头套",
+    "cloofy": "克鲁夫壳面",
+    "close": "关闭",
+    "collage": "拼贴风房间",
+    "collections": "图鉴收藏",
+    "compassionate": "富有同情心的",
+    "cone cap": "圆锥帽",
+    "conniving": "阴险的",
+    "cook": "烹饪",
+    "copy": "复制存档码",
+    "cotton candy": "棉花糖",
+    "crab dish": "螃蟹大餐",
+    "crabstew": "炖螃蟹",
+    "craft": "手工坊",
+    "cream icepack": "奶油雪糕",
+    "credits": "制作名单",
+    "crop match": "作物记忆",
+    "crown": "皇冠",
+    "cruel": "残忍的",
+    "cupcake": "纸杯蛋糕",
+    "cupid wings": "丘比特之翼",
+    "current want": "当前心愿",
+    "custom shell": "自定义壳面",
+    "cyan tulip": "青郁金香",
+    "dd head": "双角头饰",
+    "deactive": "已停用",
+    "dead": "枯萎",
+    "debug": "调试",
+    "deceitful": "狡诈的",
+    "decoration overlay": "屏幕装饰",
+    "default": "默认",
+    "demon horns": "恶魔角",
+    "demon wings": "恶魔之翼",
+    "depraved": "堕落的",
+    "developed by": "程序开发",
+    "devoted": "全心付出的",
+    "devtools": "开发者工具",
+    "dignified": "端庄大方的",
+    "discord": "Discord",
+    "display shell:": "显示机身外壳：",
+    "domineering": "盛气凌人的",
+    "don't turn off the lights": "别关灯",
+    "doubled!": "双倍!",
+    "drumstick": "大鸡腿",
+    "dumble": "哑铃",
+    "dumplings": "饺子",
+    "edit position": "调整位置",
+    "effects": "查看效果",
+    "egg": "鸡蛋",
+    "eggfish": "蛋蛋鱼",
+    "elder": "老年期",
+    "empathetic": "善解人意的",
+    "end early": "提前结束",
+    "endurance skill potion": "耐力药水",
+    "endurance skill+": "耐力药水+",
+    "enter": "输入",
+    "enter url": "输入图片链接",
+    "enter your friend code:": "输入好友代码：",
+    "eventshistory": "事件历史",
+    "exp trait:": "成长特质：",
+    "explore posts": "刷动态",
+    "expression skill potion": "表现力药水",
+    "expression skill+": "表现力药水+",
+    "factory reset": "恢复出厂设置",
+    "faithful": "忠实守信的",
+    "family tree": "家族树",
+    "feed": "喂食",
+    "feed all": "全部喂食",
+    "fidget spinner": "指尖陀螺",
+    "find friends": "寻找好友",
+    "fish": "鱼获",
+    "fish dish": "鲜鱼料理",
+    "fishing": "钓鱼",
+    "flags": "举旗大作战",
+    "flatgill": "扁鳃鱼",
+    "flour": "面粉",
+    "food": "主食",
+    "food knowledge": "美食猜猜猜",
+    "food+": "食物+",
+    "food+++": "食物+++",
+    "forest": "森林秘境",
+    "forest fungi stew": "森林菌菇炖",
+    "forgiving": "宽容的",
+    "fork": "小恶魔叉",
+    "foxy": "小狐狸玩偶",
+    "frame": "画框客厅",
+    "fresh salad": "鲜脆沙拉",
+    "friend codes": "好友代码",
+    "friend's home": "好友家里",
+    "friends": "好友",
+    "from": "从",
+    "from clipboard": "从剪贴板读取",
+    "frooties": "水果头饰",
+    "fruit collector": "摘水果大作战",
+    "fulfillment+": "满足药水+",
+    "furniture": "家具",
+    "futura": "未来风大厅",
+    "game center": "游戏厅",
+    "gameplay settings": "玩法设置",
+    "gardening": "园艺种植",
+    "gendered pets:": "宠物性别显示：",
+    "generous": "慷慨大方的",
+    "gentle": "温柔的",
+    "gentlehearted": "心怀柔情的",
+    "get a new egg": "领取新宠物蛋",
+    "get code": "获取我的代码",
+    "ghost angel": "幽灵天使",
+    "ghost devil": "幽灵恶魔",
+    "gift": "送礼物",
+    "go inside": "回到室内",
+    "go on date": "去约会",
+    "go? Guess some connections just aren't meant to form.": "离开了吗？看来有些缘分确实没法继续下去了。",
+    "gold++++": "金币++++",
+    "golden fish": "金鱼",
+    "gothic": "哥特大厅",
+    "gothic bathroom": "哥特浴室",
+    "gothic hat": "哥特礼帽",
+    "gothic kitchen": "哥特厨房",
+    "graceful": "优雅的",
+    "gracious": "温和有礼的",
+    "grating": "让人烦躁的",
+    "gray": "经典灰",
+    "greedy": "贪婪的",
+    "green": "清新绿",
+    "green tulip": "绿郁金香",
+    "grimoire": "魔法书",
+    "grown": "成熟",
+    "guess the number": "猜数字",
+    "hamburger": "汉堡",
+    "hang out": "一起玩",
+    "harvest": "收获",
+    "have bday": "过生日长大",
+    "healthy": "很健康",
+    "healthy!": "很健康！",
+    "heart beef": "爱心牛排",
+    "help me": "救救我",
+    "hephasto": "赫菲斯托花",
+    "honest": "诚实的",
+    "hopeful": "满怀希望的",
+    "hostile": "充满敌意的",
+    "hot pot": "火锅",
+    "humble": "谦逊的",
+    "indoor:": "可进屋：",
+    "ingredients": "食材",
+    "input code": "输入代码",
+    "insidious": "阴狠暗算的",
+    "install": "安装",
+    "install app": "安装应用",
+    "installed mods": "已安装模组",
+    "installing / uninstalling mods will refresh the game.": "安装或卸载模组后将自动刷新游戏。",
+    "interact": "在线互动",
+    "inventory": "背包",
+    "invite": "邀请",
+    "irritable": "暴躁易怒的",
+    "it's cold here": "这里好冷",
+    "items": "玩具",
+    "items+": "玩具+",
+    "jealous": "嫉妒心强的",
+    "jelly": "果冻",
+    "join": "加入",
+    "join (+$200)": "加入社区（+$200）",
+    "joyful": "充满喜悦的",
+    "kilmari": "基尔马里草",
+    "kind": "善良的",
+    "king burger": "巨无霸汉堡",
+    "kings crown": "国王金冠",
+    "kings rod": "国王权杖",
+    "kitchen": "厨房",
+    "koluche": "克鲁切饼",
+    "kuchice": "酷奇冰",
+    "lasagna": "千层面",
+    "lavender": "薰衣草紫",
+    "leave": "离开",
+    "leaves": "扫落叶",
+    "lemonade": "柠檬水",
+    "lettuce": "生菜",
+    "life essence": "生命精华",
+    "living room": "客厅",
+    "loading...": "加载中...",
+    "logic skill potion": "逻辑力药水",
+    "logic skill+": "逻辑力药水+",
+    "lollipop": "棒棒糖",
+    "lovely salad": "爱心沙拉",
+    "loving": "充满爱意的",
+    "loyal": "忠诚的",
+    "lucky ticket": "幸运刮刮卡",
+    "lucrios": "卢克里奥斯花",
+    "lunchbox": "便当盒",
+    "magazine": "杂志",
+    "magnanimous": "宽宏大量的",
+    "make post": "发动态",
+    "malcontent": "满腹牢骚的",
+    "malicious": "恶毒的",
+    "manipulative": "工于心计的",
+    "market": "集市",
+    "meat": "鲜肉",
+    "meatballs": "肉丸",
+    "medicine": "药水",
+    "meds": "药物",
+    "melodywich": "旋律三明治",
+    "melrosian": "梅洛斯鱼",
+    "merciful": "仁厚的",
+    "microphone": "麦克风",
+    "milk": "牛奶",
+    "mimic": "模仿秀",
+    "mini band": "迷你发带",
+    "misbehaving+": "淘气药水+",
+    "mods": "模组管理",
+    "monster": "恶魔",
+    "monster hands": "怪兽爪",
+    "monster wings": "怪兽双翼",
+    "move out": "搬出独立",
+    "mush-bathroom": "蘑菇浴室",
+    "mush-kitchen": "蘑菇厨房",
+    "mush-room": "蘑菇屋",
+    "mushroom": "蘑菇",
+    "mushroom soup": "蘑菇汤",
+    "music player": "音乐播放器",
+    "music/sfx by": "音乐与音效",
+    "narcissistic": "极度自恋的",
+    "nautical": "航海浴室",
+    "neglect!": "疏于照顾！",
+    "neglect+": "疏忽药水+",
+    "new": "新",
+    "new!": "新!",
+    "next": "下一步",
+    "no": "否",
+    "noodles": "面条",
+    "not their pet name": "不是宠物的名字",
+    "nothingness+": "虚无药水+",
+    "notifications": "消息通知",
+    "notifications:": "消息通知：",
+    "nurturing": "细心呵护的",
+    "nuts": "坚果",
+    "obnoxious": "讨厌惹人嫌的",
+    "octopus": "章鱼厨房",
+    "off": "关闭",
+    "ok": "好的",
+    "on": "开启",
+    "open shop": "打开商店",
+    "or": "或",
+    "orange": "橙色",
+    "orange carp": "橙鲤鱼",
+    "orange juice": "橙汁",
+    "orange tulip": "橙郁金香",
+    "overbearing": "专横霸道的",
+    "oyster seafood": "生蚝海鲜",
+    "paloodeh": "冰粉甜露",
+    "pancakes": "松饼",
+    "pardis": "帕尔迪斯",
+    "park": "去公园",
+    "past generations": "历代祖先",
+    "paster": "意大利面",
+    "patient": "耐心的",
+    "peach": "桃子",
+    "peachy": "蜜桃卧室",
+    "pet": "摸摸",
+    "pet grooming": "宠物洗护",
+    "petulant": "任性暴躁的",
+    "picture puzzle": "拼图大挑战",
+    "pie": "馅饼",
+    "pink": "粉红",
+    "pizza": "披萨",
+    "plain": "简约浴室",
+    "plant": "种植",
+    "play": "玩耍",
+    "play time:": "游玩时长：",
+    "polfish": "波尔鱼",
+    "potato": "土豆",
+    "potato soup": "土豆浓汤",
+    "potion of aging up": "成长药水",
+    "potion of fulfillment": "满足药水",
+    "potion of misbehaving": "淘气药水",
+    "potion of neglect": "疏忽药水",
+    "potion of nothingness": "虚无药水",
+    "potion of well behaving": "乖巧药水",
+    "princess": "公主房",
+    "principled": "坚守原则的",
+    "prize giver": "神秘派奖员",
+    "profile": "个人档案",
+    "propose": "求婚",
+    "pumpkin": "南瓜",
+    "punkfish": "朋克鱼",
+    "pure": "纯洁的",
+    "purple": "梦幻紫",
+    "purple headphones": "紫色耳机",
+    "purple tulip": "紫郁金香",
+    "puzzlewich": "拼图三明治",
+    "quiche": "咸派",
+    "radiant": "光彩照人的",
+    "rainbow": "彩虹",
+    "rainbow cake": "彩虹蛋糕",
+    "rainbow hat": "彩虹帽",
+    "rate us!": "给我们评分！",
+    "rate!": "去评分！",
+    "rattle": "摇铃",
+    "reckless": "鲁莽的",
+    "red": "活力红",
+    "red bowol": "红润盖饭",
+    "red tulip": "红郁金香",
+    "redécor room": "装修房间",
+    "release me": "放我出去",
+    "remove": "移除",
+    "rename": "重命名",
+    "reset": "重置",
+    "reset pet data": "重置当前宠物",
+    "reset shell size": "重置外壳大小",
+    "reset view size": "重置画面大小",
+    "resetting...": "正在重置……",
+    "respectful": "尊重他人的",
+    "retroboy": "复古掌机",
+    "return home": "回到家中",
+    "reviver hood": "幽灵兜帽",
+    "reward collected": "奖励已领取",
+    "rewards store": "点赞兑换铺",
+    "rice": "大米",
+    "rice ball": "饭团",
+    "roasted sweet potatoes": "烤红薯",
+    "robotty": "小机器人",
+    "rod rush": "疾风甩竿",
+    "rubicube": "魔方",
+    "ruthless": "冷酷无情的",
+    "s-special dish": "S级特制料理",
+    "sambooseh": "炸三角饺",
+    "santa cake": "圣诞蛋糕",
+    "santa hat": "圣诞帽",
+    "save management": "存档管理",
+    "scheming": "爱耍阴谋的",
+    "scoped icecream": "勺挖冰淇淋",
+    "seafloor": "海底世界",
+    "search": "搜索",
+    "secretary": "秘书眼镜",
+    "see changelog": "查看更新日志",
+    "see whats new": "查看更新详情",
+    "seedling": "幼苗",
+    "seeds": "种子",
+    "selfish": "自私的",
+    "sell": "出售",
+    "send": "发送",
+    "send feedback": "提交建议",
+    "send message": "发私信",
+    "serene": "宁静安详的",
+    "set": "确定",
+    "set name/gender": "设置名字/性别",
+    "set nickname": "修改昵称",
+    "shell button:": "外壳按键：",
+    "shell design": "机身壳面",
+    "shell logo:": "外壳徽标：",
+    "shell shape:": "外壳造型：",
+    "shopping": "采购获取食材",
+    "show want name:": "显示心愿名称：",
+    "sick": "生病了",
+    "sick!": "生病了！",
+    "sil": "银丝鱼",
+    "silky (sky)": "丝柔秘境（晴空）",
+    "silky retreat": "丝柔秘境",
+    "since": "时间始于",
+    "sincere": "真诚的",
+    "skate": "滑板",
+    "skills affecting evolution:": "技能影响进化：",
+    "skills will override care ratings": "技能会在进化时替代",
+    "sky bread": "云朵面包",
+    "slateblue": "石青蓝",
+    "sleep": "睡觉",
+    "sleep replacement": "清醒剂",
+    "sleeping": "睡眠时段",
+    "smartphone": "智能手机",
+    "snackfin": "鱼鳍脆饼",
+    "snacks": "零食",
+    "snacks and bits": "什锦小零嘴",
+    "sneaky": "鬼鬼祟祟的",
+    "social": "社交动态",
+    "something followed me": "有东西跟着我回来了",
+    "sound fx:": "音效：",
+    "spaghetti": "番茄意面",
+    "spawn": "菌丝",
+    "spicy dragon pot": "麻辣龙锅",
+    "spiteful": "刻薄的",
+    "spookandy": "幽灵糖",
+    "spotted gill": "斑点鳃鱼",
+    "spring": "春季",
+    "square fish": "方块鱼",
+    "star nuggies": "星星鸡块",
+    "start": "开始",
+    "starts with": "开头为",
+    "stats": "状态",
+    "stay with parents": "托付给父母照顾",
+    "steadfast": "坚定不移的",
+    "stir veggies": "炒时蔬",
+    "strawberry donut": "草莓甜甜圈",
+    "strawberry icecream": "草莓冰淇淋",
+    "strawberry pie": "草莓派",
+    "stubborn": "固执的",
+    "stuffed pumpkin": "酿南瓜",
+    "sugar": "白糖",
+    "sullen": "阴沉愠怒的",
+    "summer": "夏季",
+    "sunny savory soup": "暖阳咸香汤",
+    "sunset": "日落",
+    "sushi": "寿司",
+    "sushi set": "寿司拼盘",
+    "sweet percula": "甜心小丑鱼",
+    "sweet potato": "红薯",
+    "sweet rainbow": "甜蜜彩虹",
+    "sweetbread": "甜面包",
+    "sync character": "同步形象",
+    "system settings": "系统与外观设置",
+    "s░666666666664": "s░666666666664",
+    "tacos": "玉米卷",
+    "takoyaki": "章鱼小丸子",
+    "tap effects:": "点击特效：",
+    "teen": "少年期",
+    "telesushi": "幻光寿司",
+    "tenderhearted": "心肠柔软的",
+    "tetrocana": "泰特罗卡纳花",
+    "thanks for participating!": "感谢你的参与和反馈！",
+    "the beach": "海边沙滩",
+    "the mall": "购物中心",
+    "the others are watching": "其它的影子正在注视着",
+    "these animals left because they were neglected:": "以下小动物因为受到冷落而离开了：",
+    "they never left": "它们从未离开",
+    "this body is wrong": "这具身体不对劲",
+    "tilted fedora": "斜戴礼帽",
+    "tiny": "小苗",
+    "to": "到",
+    "toad fish": "蟾蜍鱼",
+    "toasted marshmallows": "烤棉花糖",
+    "tomato": "番茄",
+    "trait:": "性格特质：",
+    "tv head": "电视头套",
+    "uid:": "用户 ID：",
+    "underworld tickets": "幽冥门票",
+    "unfriend": "解除好友",
+    "uni": "独角兽",
+    "uninstall": "卸载",
+    "unlock": "解锁",
+    "unrepentant": "执迷不悟的",
+    "uplifting": "令人振奋的",
+    "use toilet": "上厕所",
+    "user": "用户信息",
+    "vacation": "外出度假",
+    "vain": "虚荣的",
+    "valentine": "情人节小屋",
+    "vanilla icecream": "香草冰淇淋",
+    "vegetables cut": "切盘蔬菜",
+    "veggie burger": "素食汉堡",
+    "veggies basket": "鲜蔬篮",
+    "veggies curry": "蔬菜咖喱",
+    "veggies roll": "蔬菜卷",
+    "veggies stew": "炖时蔬",
+    "veggiesoup": "蔬菜汤",
+    "vengeful": "报复心重的",
+    "very healthy": "非常健康",
+    "very healthy!": "非常健康！",
+    "very sick": "病得很重",
+    "very sick!": "病得很重！",
+    "vibration:": "震动反馈：",
+    "vindictive": "记仇的",
+    "vintage": "复古厨房",
+    "vintage orange": "复古橙调",
+    "virtuous": "品德高尚的",
+    "water": "浇水",
+    "watermelon": "西瓜",
+    "we all come back wrong": "回来的早就不是原本的我们",
+    "welcome to the post office!": "欢迎光临邮局！",
+    "well behaving+": "乖巧药水+",
+    "what can I do for you?": "有什么可以帮到你呢？",
+    "what would you like to to be added in the next update?": "你希望下次更新加入什么功能呢？",
+    "when evolving.": "照料度评价。",
+    "when the skill's progress bar turns": "当技能进度条变为",
+    "when the skill's progress bar turns orange or green": "当技能进度条变为橙色或绿色时",
+    "why did you bring me back?": "为什么把我带回来？",
+    "wings": "小翅膀",
+    "winter": "冬季",
+    "wise": "睿智的",
+    "witch hat": "巫师帽",
+    "wooden": "原木小屋",
+    "woodland headdress": "森林花冠",
+    "w░43337": "w░43337",
+    "xiao long bao": "小笼包",
+    "yellow tulip": "黄郁金香",
+    "yes": "是",
+    "yes ($100)": "查看（$100）",
+    "yes (delete)": "是（确认删除）",
+    "yes, move out": "是的，让它独立",
+    "your home": "自己家里",
+    "★ Symbol indicates the item is only obtainable from cooking and has special effect(s)": "★ 标记表示该料理仅能通过烹饪获得，且带有特殊效果"
+  },
+  "templates": [
+    {
+      "pattern": "^Hey (.+?), that letter was\\.\\.\\. something\\. I don't know what\\. But not good\\. Maybe next time use better words\\? Confused\\.$",
+      "replace": "嘿 $1，你这封信写得……很特别，我都不太会评价了。不过好像不太妙，下次试试用更通顺的词吧？满头问号。"
+    },
+    {
+      "pattern": "^(.+?), I stared at your letter for a long time and still have no idea what you were trying to say\\. Please write better next time\\.$",
+      "replace": "$1，我盯着你的信看了好久，还是完全没明白你想说什么……下次请写清楚一点哦。"
+    },
+    {
+      "pattern": "^Hey (.+?), your letter was short so I read it fast\\. After that I went and ate a king burger\\. It was very good\\. Anyway hope you're doing okay\\.$",
+      "replace": "嘿 $1，你的信很短，我一下就读完啦！读完我就去啃了个巨无霸汉堡，味道超赞。总之希望你最近一切都好呀。"
+    },
+    {
+      "pattern": "^Dear (.+?), I got your letter but I was distracted because I saw a really cute dog outside my window\\. I forgot what you wrote\\. Sorry\\. Write again maybe\\?$",
+      "replace": "亲爱的 $1，你的信我收到啦！不过刚巧窗外有只超可爱的小狗路过，我走神了，把信里写啥都忘了……抱歉呀，要不你再写一封？"
+    },
+    {
+      "pattern": "^(.+?), I read your letter but honestly I was thinking about lunch the whole time\\. I had a good telesushi\\. Hope your day was okay too\\.$",
+      "replace": "$1，我看完你的信了，但老实说脑子里全程都在想午饭吃啥……我吃了一顿超满足的幻光寿司！希望你今天也过得开心。"
+    },
+    {
+      "pattern": "^Hey (.+?), thanks for your letter\\. Today I found a really nice leaf and played with it for an hour\\. It was a good leaf\\. Anyway your letter was fine\\. Hope you're well\\.$",
+      "replace": "嘿 $1，谢谢你的来信！今天我捡到一片超漂亮的树叶，玩了整整一小时，真是一片好叶子呀！说回你的信，写得还不错，祝一切安好。"
+    },
+    {
+      "pattern": "^Dear (.+?), I read your letter and then I took a nap\\. When I woke up I ate a small snack\\. Nothing exciting happened but nothing bad either\\. Just a normal day\\.$",
+      "replace": "亲爱的 $1，我读完信就舒舒服服睡了个午觉，醒来后还吃了点小零食。今天没什么惊心动魄的大事，也没什么烦恼，是很平凡惬意的一天。"
+    },
+    {
+      "pattern": "^(.+?), your letter showed up while I was counting clouds\\. I got to seventeen before I lost track\\. Your letter was okay\\. Not amazing but not bad\\. Just like my cloud counting\\.$",
+      "replace": "$1，你的信寄到时我正在数天上的云朵呢，数到第十七朵时一不小心数乱了。这封信写得普普通通，不算惊艳但也不差，跟我数云朵的水平差不多啦！"
+    },
+    {
+      "pattern": "^(.+?), WOW!!! Your letter was SO good!!! I laughed and laughed and then I read it to my friend!!! You really know how to write!!! More letters like this please!!!$",
+      "replace": "$1，哇塞！！！你写得也太棒了吧！！！我笑得停不下来，还念给我的朋友们听呢！！！你真的太会写信了！！！请多寄点这样的信来呀！！！"
+    },
+    {
+      "pattern": "^Hey hey (.+?)!!! This letter was AMAZING!!! I carried it around all day!!! Best mail I've gotten in forever!!! You're the best letter writer ever!!!$",
+      "replace": "嘿嘿 $1！！！这封信简直绝了！！！我今天一整天都随身揣着它呢！！！这是我好久以来收到最棒的一封信！！！你简直是最会写信的大文豪！！！"
+    },
+    {
+      "pattern": "^Dear (.+?), I loved your letter so much!!! I read it five times!!! I put it under my pillow so I can read it again tomorrow!!! Please write back fast!!!$",
+      "replace": "亲爱的 $1，我超级喜欢你的这封信！！！我一口气读了五遍！！！还把它压在枕头底下，明天睡醒还要再看一遍！！！快点再给我回信呀！！！"
+    },
+    {
+      "pattern": "^Dear (.+?),?$",
+      "replace": "亲爱的 $1："
+    },
+    {
+      "pattern": "^Already letting (.+?) go\\? Guess some connections just aren't meant to form\\.$",
+      "replace": "这么快就要送走 $1 了吗？看来有些缘分确实还不够深呢。"
+    },
+    {
+      "pattern": "^You weren't really ready for this responsibility, were you\\?$",
+      "replace": "你大概还没准备好承担起照顾它的责任吧？"
+    },
+    {
+      "pattern": "^Please think twice before getting another pet\\.$",
+      "replace": "下次领养新宠物之前，一定要三思而后行啊。"
+    },
+    {
+      "pattern": "^You and (.+?) barely had any time together!$",
+      "replace": "你和 $1 相处的时间实在太短暂了！"
+    },
+    {
+      "pattern": "^A day wasn't enough to really get to know each other\\.$",
+      "replace": "短短一天，根本来不及好好了解彼此。"
+    },
+    {
+      "pattern": "^Maybe your paths will cross again when you have more time to spare\\.$",
+      "replace": "等将来你有了更充裕的时间，也许你们还会再次相遇吧。"
+    },
+    {
+      "pattern": "^It's been (.+?) since we met, and while our journey had its ups and downs, I'll remember the good times most\\. Thank you for being there when it mattered\\. Take care!$",
+      "replace": "从相遇至今已经过去了 $1。这一路有过起起伏伏，但留在记忆里的永远是开心的时光。谢谢你在关键时刻一直陪着我，保重哦！"
+    },
+    {
+      "pattern": "^Thank you for taking care of me for the past (.+?), I will cherish every memory we have and will not forget about all the moments we shared together <3$",
+      "replace": "感谢你过去 $1 对我的悉心陪伴！我会珍藏我们之间的每一段回忆，永远不会忘记一起度过的点点滴滴 <3"
+    },
+    {
+      "pattern": "^(.+?) is now old enough to start school\\.$",
+      "replace": "$1 已经到了可以上学堂的年纪啦！"
+    },
+    {
+      "pattern": "^Eat food (\\d+) times?\\.$",
+      "replace": "吃东西 $1 次。"
+    },
+    {
+      "pattern": "^Pat your pet (\\d+) times?\\.$",
+      "replace": "抚摸宠物 $1 次。"
+    },
+    {
+      "pattern": "^Give gift to a friend (\\d+) times?\\.$",
+      "replace": "给好友送礼 $1 次。"
+    },
+    {
+      "pattern": "^Cook (\\d+) times?\\.$",
+      "replace": "做饭 $1 次。"
+    },
+    {
+      "pattern": "^Win at the game center (\\d+) times?\\.$",
+      "replace": "在游戏厅获胜 $1 次。"
+    },
+    {
+      "pattern": "^Interact with online players (\\d+) times?\\.$",
+      "replace": "与线上玩家互动 $1 次。"
+    },
+    {
+      "pattern": "^Buy food or snacks (\\d+) times?\\.$",
+      "replace": "购买主食或零食 $1 次。"
+    },
+    {
+      "pattern": "^Invite a friend over (\\d+) times?\\.$",
+      "replace": "邀请好友来做客 $1 次。"
+    },
+    {
+      "pattern": "^Check social media posts (\\d+) times?\\.$",
+      "replace": "浏览社交动态 $1 次。"
+    },
+    {
+      "pattern": "^Find a park friend (\\d+) times?\\.$",
+      "replace": "在公园结交新朋友 $1 次。"
+    },
+    {
+      "pattern": "^Bathe your pet (\\d+) times?\\.$",
+      "replace": "给宠物洗澡 $1 次。"
+    },
+    {
+      "pattern": "^Use the toilet (\\d+) times?\\.$",
+      "replace": "去上厕所 $1 次。"
+    },
+    {
+      "pattern": "^Clean the room (\\d+) times?\\.$",
+      "replace": "打扫房间 $1 次。"
+    },
+    {
+      "pattern": "^Visit the doctor (\\d+) times?\\.$",
+      "replace": "去医院看病 $1 次。"
+    },
+    {
+      "pattern": "^Fulfill your pet's want (\\d+) times?\\.$",
+      "replace": "满足宠物心愿 $1 次。"
+    },
+    {
+      "pattern": "^Play with an item (\\d+) times?\\.$",
+      "replace": "和玩具玩耍 $1 次。"
+    },
+    {
+      "pattern": "^Visit Hubchi (\\d+) times?\\.$",
+      "replace": "前往 Hubchi 线上广场 $1 次。"
+    },
+    {
+      "pattern": "^Visit the mall (\\d+) times?\\.$",
+      "replace": "去逛购物中心 $1 次。"
+    },
+    {
+      "pattern": "^Visit the market (\\d+) times?\\.$",
+      "replace": "去逛集市 $1 次。"
+    },
+    {
+      "pattern": "^Plant something in the garden (\\d+) times?\\.$",
+      "replace": "在花园种下植物 $1 次。"
+    },
+    {
+      "pattern": "^Water your garden plant (\\d+) times?\\.$",
+      "replace": "给花园植物浇水 $1 次。"
+    },
+    {
+      "pattern": "^Play with your pet animal (\\d+) times?\\.$",
+      "replace": "陪后院小动物玩耍 $1 次。"
+    },
+    {
+      "pattern": "^Feed your pet animal (\\d+) times?\\.$",
+      "replace": "喂养后院小动物 $1 次。"
+    },
+    {
+      "pattern": "^Order something on Snapmeal (\\d+) times?\\.$",
+      "replace": "在闪食外卖点一单 $1 次。"
+    },
+    {
+      "pattern": "^Earn points at school (\\d+) times?\\.$",
+      "replace": "在学校上课得分 $1 次。"
+    },
+    {
+      "pattern": "^Go to the restaurant (\\d+) times?\\.$",
+      "replace": "去餐厅用餐 $1 次。"
+    },
+    {
+      "pattern": "^Do a Homeworld Getaways activity (\\d+) times?\\.$",
+      "replace": "完成母星度假活动 $1 次。"
+    },
+    {
+      "pattern": "^Scratch a lucky ticket (\\d+) times?\\.$",
+      "replace": "刮一张幸运彩票 $1 次。"
+    },
+    {
+      "pattern": "^Catch a fish (\\d+) times?\\.$",
+      "replace": "在钓鱼塘钓起鱼儿 $1 次。"
+    },
+    {
+      "pattern": "^Day (\\d+)$",
+      "replace": "第 $1 天"
+    },
+    {
+      "pattern": "^Open the\\s*<br>\\s*<b>(.+?)</b>\\s*<br>\\s*for\\s*<br>\\s*(.+?)\\?$",
+      "replace": "确定花费 $2 <br>打开 <b>$1</b> 吗？"
+    },
+    {
+      "pattern": "^<b>(.+?)</b> is dead but you can choose to revive them only <b>once</b>, do you want to revive them\\?$",
+      "replace": "<b>$1</b> 已经离世了，不过你还有<b>仅此一次</b>的复活机会，要复活它吗？"
+    },
+    {
+      "pattern": "^yes \\(\\$(\\d+)\\)$",
+      "replace": "确认（$$$1）"
+    },
+    {
+      "pattern": "^Pickup (.+?) from their parents house\\?$",
+      "replace": "要把 $1 从爸爸妈妈家接回来吗？"
+    },
+    {
+      "pattern": "^revive \\(\\$(\\d+)\\)$",
+      "replace": "复活（$$$1）"
+    },
+    {
+      "pattern": "^Welcome back!\\s*<b>(.+?)</b> missed you in those <b>(.+?)</b> you were away$",
+      "replace": "欢迎回来！<br>你离开的这 <b>$2</b> 里，<b>$1</b> 一直在想你！"
+    },
+    {
+      "pattern": "^Sorry for the inconvenience, here's <b>(\\d+) mission pts</b> and <b>\\$(\\d+)</b>!$",
+      "replace": "抱歉给你带来不便，送上 <b>$1 任务积分</b>和 <b>$$$2</b> 作为补偿！"
+    },
+    {
+      "pattern": "^You've redeemed <b>\\$1000</b>!<br><br> Thanks for playing!$",
+      "replace": "你已成功兑换 <b>$$1000</b>！<br><br> 感谢游玩！"
+    },
+    {
+      "pattern": "^You've redeemed <b>\\$(\\d+)</b>, <b>(\\d+) Mission pts</b>!$",
+      "replace": "你已成功兑换 <b>$$$1</b> 和 <b>$2 任务积分</b>！"
+    },
+    {
+      "pattern": "^You've redeemed <b>x(\\d+) (.+?)</b>$",
+      "replace": "你已获得 x$1 <b>$2</b>！"
+    },
+    {
+      "pattern": "^New update is available!<b>\\s*<div><small>(.+?)</small></div>\\s*(.+?)$",
+      "replace": "发现新版本更新！<b><div><small>$1</small></div> $2"
+    },
+    {
+      "pattern": "^Are you trying to load <div style=\"font-weight: bold\">([\\s\\S]+?)</div>$",
+      "replace": "确定要载入这只宠物吗？<div style=\"font-weight: bold\">$1</div>"
+    },
+    {
+      "pattern": "^What do you want to do with (.+?)\\?$",
+      "replace": "你想对 $1 进行什么操作？"
+    },
+    {
+      "pattern": "^(.+?) is now your pet!$",
+      "replace": "$1 现在成为你的伙伴啦！"
+    },
+    {
+      "pattern": "^([\\s\\S]+?) was added to the friends list!$",
+      "replace": "$1 已添加到好友列表！"
+    },
+    {
+      "pattern": "^([\\s\\S]+?) has been added to the friends list!$",
+      "replace": "$1 已成功加入好友列表！"
+    },
+    {
+      "pattern": "^Are you sure you want to change your pet's sprite to (.+?)\\?$",
+      "replace": "确定要把宠物外观更改为 $1 吗？"
+    },
+    {
+      "pattern": "^Set tester: true$",
+      "replace": "已开启测试模式"
+    },
+    {
+      "pattern": "^Set tester: false$",
+      "replace": "已关闭测试模式"
+    },
+    {
+      "pattern": "^auto-saves every (\\d+) secs$",
+      "replace": "每 $1 秒自动存"
+    },
+    {
+      "pattern": "^Are you sure you want to visually change your character\\?\\s*<br>(.+?)$",
+      "replace": "确定要把角色形象切换为这个外观吗？<br>$1"
+    },
+    {
+      "pattern": "^Are you sure you want to change back to your original character\\?\\s*<br>(.+?)$",
+      "replace": "确定要恢复原本的角色形象吗？<br>$1"
+    },
+    {
+      "pattern": "^Do you want to deactivate your mods\\?([\\s\\S]*)$",
+      "replace": "确定要停用所有模组吗？$1"
+    },
+    {
+      "pattern": "^Do you want to activate your mods\\?([\\s\\S]*)$",
+      "replace": "确定要启用所有模组吗？$1"
+    },
+    {
+      "pattern": "^([\\s\\S]+?)<br>\\s*<small style=\"font-size: small\">by (.+?)</small>$",
+      "replace": "$1 <br> <small style=\"font-size: small\">作者：$2</small>"
+    },
+    {
+      "pattern": "^by (.+?)$",
+      "replace": "作者：$1"
+    },
+    {
+      "pattern": "^Are you sure you want to uninstall <b>(.+?)</b>\\?$",
+      "replace": "确定要卸载模组 <b>$1</b> 吗？"
+    },
+    {
+      "pattern": "^<b>(.+?)</b> uninstalled successfully, refreshing\\.\\.\\.$",
+      "replace": "已卸载 <b>$1</b>，正在刷新……"
+    },
+    {
+      "pattern": "^<b>(.+?)</b> updated! <br><br> refreshing\\.\\.\\.$",
+      "replace": "<b>$1</b> 已更新！<br><br>正在刷新……"
+    },
+    {
+      "pattern": "^<b>(.+?)</b> installed! <br><br> refreshing\\.\\.\\.$",
+      "replace": "<b>$1</b> 已安装！<br><br>正在刷新……"
+    },
+    {
+      "pattern": "^Something went wrong, Invalid package: (.+)$",
+      "replace": "出错了，模组包无效：$1"
+    },
+    {
+      "pattern": "^Version (.+)$",
+      "replace": "版本 $1"
+    },
+    {
+      "pattern": "^baby - gen (\\d+)$",
+      "replace": "婴儿期 · 第 $1 代"
+    },
+    {
+      "pattern": "^child - gen (\\d+)$",
+      "replace": "幼儿期 · 第 $1 代"
+    },
+    {
+      "pattern": "^teen - gen (\\d+)$",
+      "replace": "少年期 · 第 $1 代"
+    },
+    {
+      "pattern": "^adult - gen (\\d+)$",
+      "replace": "成年期 · 第 $1 代"
+    },
+    {
+      "pattern": "^elder - gen (\\d+)$",
+      "replace": "老年期 · 第 $1 代"
+    },
+    {
+      "pattern": "^(\\d+) generations?$",
+      "replace": "共 $1 代"
+    },
+    {
+      "pattern": "^(\\d+) hours? and (\\d+) minutes?$",
+      "replace": "$1 小时 $2 分钟"
+    },
+    {
+      "pattern": "^(\\d+) minutes?$",
+      "replace": "$1 分钟"
+    },
+    {
+      "pattern": "^(\\d+) seconds?$",
+      "replace": "$1 秒"
+    },
+    {
+      "pattern": "^(\\d+) hours?$",
+      "replace": "$1 小时"
+    },
+    {
+      "pattern": "^<b>(.+?)</b> has attended all of their classes today!<br><br>Come back tomorrow after <b>(.+?)</b>$",
+      "replace": "<b>$1</b> 今天已经上完所有课程啦！<br><br>明天 <b>$2</b> 后再来上课吧"
+    },
+    {
+      "pattern": "^(.+?) will work as\\s*<b>(.+?)</b>\\s*for\\s*<b>(.+?)</b>\\s*and gets paid\\s*<b>([\\s\\S]+?)</b>$",
+      "replace": "$1 将去当 <b>$2</b>，工作 <b>$3</b>，报酬为 <b>$4</b>"
+    },
+    {
+      "pattern": "^Do you want to see (.+?)'s <b>next possible evolution\\(s\\)</b> based on different <b>care ratings</b>\\?$",
+      "replace": "想根据不同的<b>照料度</b>，查看 $1 <b>接下来可能进化的形态</b>吗？"
+    },
+    {
+      "pattern": "^Do you want to see (.+?) and (.+?)'s baby <b>offspring</b>\\?$",
+      "replace": "想提前看看 $1 和 $2 的<b>后代宝宝</b>长什么样吗？"
+    },
+    {
+      "pattern": "^Searching for \"(.+?)\"\\.\\.\\.$",
+      "replace": "正在搜索“$1”……"
+    },
+    {
+      "pattern": "^Do you want to add ([\\s\\S]+?) to your friends list\\?$",
+      "replace": "要把 $1 加为好友吗？"
+    },
+    {
+      "pattern": "^You are already friends with (.+?)$",
+      "replace": "你和 $1 已经是好友啦"
+    },
+    {
+      "pattern": "^Name set to \"(.+?)\"$",
+      "replace": "名字已设为“$1”"
+    },
+    {
+      "pattern": "^Name set to (.+?)!$",
+      "replace": "名字已设为 $1！"
+    },
+    {
+      "pattern": "^([\\s\\S]+?) made \\$(\\d+)!$",
+      "replace": "$1 赚到了 $$$2！"
+    },
+    {
+      "pattern": "^You can only leave (.+?) at their parents house between <b>(.+?)</b> and <b>(.+?)</b>$",
+      "replace": "只有在 <b>$2</b> 至 <b>$3</b> 之间才能把 $1 送到父母家照看哦"
+    },
+    {
+      "pattern": "^(.+?) will be with their parents, who will look after them from <b>(.+?)</b> to <b>(.+?)</b>, is that ok\\?$",
+      "replace": "$1 将由爸爸妈妈照看到 <b>$3</b>（时段 $2–$3），确定交给他们照顾吗？"
+    },
+    {
+      "pattern": "^You've won!<br><br>The number was <b>(\\d+)</b>!$",
+      "replace": "你赢了！<br><br>正确数字正是 <b>$1</b>！"
+    },
+    {
+      "pattern": "^You've lost!<br><br>The number was <b>(\\d+)</b>!$",
+      "replace": "可惜猜错了！<br><br>正确数字是 <b>$1</b>！"
+    },
+    {
+      "pattern": "^You got <b>(\\d+)</b>/<b>(\\d+)</b> right!$",
+      "replace": "你刮中了 <b>$1</b>/<b>$2</b> 个！"
+    },
+    {
+      "pattern": "^You sent a letter to ([\\s\\S]+?) too recently!$",
+      "replace": "你不久前才刚给 $1 寄过信，晚点再来寄吧！"
+    },
+    {
+      "pattern": "^Try to use the words that best describe the ([\\s\\S]+?)$",
+      "replace": "请选出最能形容这位 $1 的词语"
+    },
+    {
+      "pattern": "^([\\s\\S]+?) was impressed!$",
+      "replace": "$1 对你的评价非常满意！"
+    },
+    {
+      "pattern": "^([\\s\\S]+?) was not impressed!$",
+      "replace": "$1 好像不太满意……"
+    },
+    {
+      "pattern": "^<b>(.+?) has been revived!</b>\\s*<br><br>\\s*please take better care of them from now on since you won't be able to revive them again!$",
+      "replace": "<b>$1 已经复活了！</b><br><br>以后一定要好好照顾它哦，不会再有第二次复活机会了！"
+    },
+    {
+      "pattern": "^<b>\"(.+?)\"</b> activity has ended and (.+?) is back home!$",
+      "replace": "<b>$1</b> 活动已经结束，$2 平安回家啦！"
+    },
+    {
+      "pattern": "^(<div[\\s\\S]+?</div>)\\s*(.+?)\\s+will be (?:done|back)\\s+<b>in ([^<]+)</b>$",
+      "replace": "$1 $2 还有 <b>$3</b> 就回来啦"
+    },
+    {
+      "pattern": "^(.+?) and (.+?) had a wonderful time together!\\s*<br><br>\\s*Do you want to propose to (.+?)\\?$",
+      "replace": "$1 和 $2 度过了一段超甜蜜的时光！<br><br>要向 $3 求婚吗？"
+    },
+    {
+      "pattern": "^(.+?) and <div>([\\s\\S]+?)</div> will get married and you'll receive their egg, are you sure\\?$",
+      "replace": "$1 将与 <div>$2</div> 喜结连理，随后你会收到它们的新宠物蛋，确定结婚吗？"
+    },
+    {
+      "pattern": "^Are you sure you want to remove <b>(.+?) \\((seedling|tiny|grown|dead)\\)</b>\\?$",
+      "replace": "确定要移除这株 <b>$1</b>（<b>$2</b>）吗？"
+    },
+    {
+      "pattern": "^Choose a name for ([\\s\\S]+?):$",
+      "replace": "请为 $1 起个名字："
+    },
+    {
+      "pattern": "^A new animal ([\\s\\S]+?) has chosen your backyard as their new home\\. Take good care of them!$",
+      "replace": "一只新来的小动物 $1 看中了你的后院，在这里安家啦！记得好好照顾它哦！"
+    },
+    {
+      "pattern": "^Are you sure you want release (.+?) back into the wild\\?$",
+      "replace": "确定要把 $1 放归大自然吗？"
+    },
+    {
+      "pattern": "^(.+?) has been released back into the wild\\.$",
+      "replace": "$1 已经回到大自然中啦。"
+    },
+    {
+      "pattern": "^Do you want to go on a date with <div>([\\s\\S]+?)</div>\\?$",
+      "replace": "要和 <div>$1</div> 去约会吗？"
+    },
+    {
+      "pattern": "^Every time you interact with another pet you'll receive$",
+      "replace": "每次和其他宠物互动，你都能获得"
+    },
+    {
+      "pattern": "^(\\d+) and they'll receive$",
+      "replace": "$1，对方也会获得"
+    },
+    {
+      "pattern": "^Do you want to upload (.+?) to HUBCHI so that other players can see and interact with them\\?$",
+      "replace": "要把 $1 上传到 HUBCHI 线上广场，让其他玩家也能看到并和它互动吗？"
+    },
+    {
+      "pattern": "^Do you want to update your HUBCHI persona to be in sync with (.+?)'s latest appearance\\?$",
+      "replace": "要将你的 HUBCHI 线上形象同步更新为 $1 的最新外观吗？"
+    },
+    {
+      "pattern": "^You don't have enough interactions to unlock (.+?)\\.$",
+      "replace": "你的互动点赞还不够，暂无法解锁 <b>$1</b>。"
+    },
+    {
+      "pattern": "^<b>(.+?)</b> unlocked!$",
+      "replace": "已解锁 <b>$1</b>！"
+    },
+    {
+      "pattern": "^Are you sure you want to end (.+?)'s vacation\\?$",
+      "replace": "确定要提前结束 $1 的假期吗？"
+    },
+    {
+      "pattern": "^(.+?)\\s*<br>made x(\\d+)<br>\\s*<b>(.+?)</b>!$",
+      "replace": "$1 <br>做出了 x$2 份<br> <b>$3</b>！"
+    },
+    {
+      "pattern": "^(.+?)\\s*<br>failed to make anything edible!<br>$",
+      "replace": "$1 <br>翻车啦，什么能吃的都没做出来！<br>"
+    },
+    {
+      "pattern": "^(.+?) is very healthy$",
+      "replace": "$1 现在非常健康！"
+    },
+    {
+      "pattern": "^(.+?) is very sick$",
+      "replace": "$1 现在病得很重……"
+    },
+    {
+      "pattern": "^(.+?) is sick$",
+      "replace": "$1 生病了……"
+    },
+    {
+      "pattern": "^(.+?) is healthy$",
+      "replace": "$1 很健康！"
+    },
+    {
+      "pattern": "^(.+?) worked for (\\d+) seconds$",
+      "replace": "$1 努力工作了 $2 秒"
+    },
+    {
+      "pattern": "^(.+?) made \\$(\\d+)$",
+      "replace": "$1 赚到了 $$$2！"
+    },
+    {
+      "pattern": "^(.+?) won \\$(\\d+)$",
+      "replace": "$1 赢得了 $$$2！"
+    },
+    {
+      "pattern": "^(.+?) lost!$",
+      "replace": "$1 输掉了这局！"
+    },
+    {
+      "pattern": "^This item is not appropriate for (.+?)'s age!$",
+      "replace": "这件玩具不太适合 $1 现在的年龄玩哦！"
+    },
+    {
+      "pattern": "^Crafted x1 <b>(.+?)</b>!$",
+      "replace": "成功制作了 1 个 <b>$1</b>！"
+    },
+    {
+      "pattern": "^Don't have enough (.+?)!$",
+      "replace": "<b>$1</b> 不够啦！"
+    },
+    {
+      "pattern": "^You don't have a ([\\s\\S]+?) purchase some from the shop using ([\\s\\S]+?)$",
+      "replace": "你还没有 $1，请先用 $2 在商店买一张"
+    },
+    {
+      "pattern": "^Do you want to enter the Underworld\\? This will cost you x1 ([\\s\\S]+?)$",
+      "replace": "确定要进入幽冥界吗？这将消耗 1 张 $1"
+    },
+    {
+      "pattern": "^Are you sure you want to <b>([^<]+)</b>\\s+with\\s+<i>([^<]+)</i>\\?\\s*<br><br>\\s*(.+?) will go out for <b>([^<]+)</b>$",
+      "replace": "确定要和 <i>$2</i> 一起去 <b>$1</b> 吗？<br><br>$3 将外出大约 <b>$4</b>"
+    },
+    {
+      "pattern": "^Are you sure you want to <b>([^<]+)</b>\\?\\s*<br><br>\\s*(.+?) will go out for <b>([^<]+)</b>$",
+      "replace": "确定要去 <b>$1</b> 吗？<br><br>$2 将外出大约 <b>$3</b>"
+    },
+    {
+      "pattern": "^(.+?) will visit their home planet to do one of <i>Homeworld Getaway</i> activities$",
+      "replace": "$1 将回到自己的母星，体验各种<i>母星度假</i>活动"
+    },
+    {
+      "pattern": "^(.+?) doesn't have any friends right now<br><br><small>Visit the park to find new friends<small>$",
+      "replace": "$1 目前还没有好友呢<br><br><small>快去公园逛逛、结交新伙伴吧</small>"
+    },
+    {
+      "pattern": "^This will turn <b>(.+?)</b> into an? ([\\s\\S]+?),(?:</div>)?\\s*do you want to continue\\?$",
+      "replace": "这将会把 <b>$1</b> 变成 $2，确定要继续吗？"
+    },
+    {
+      "pattern": "^You need to be best friends with\\s*<b>(.+?)</b>\\s*before asking to be converted to\\s*<div>([\\s\\S]+?)</div>$",
+      "replace": "你需要先和 <b>$1</b> 成为挚友，才能请它把你转化为 <div>$2</div>"
+    },
+    {
+      "pattern": "^This will turn your pet into ([\\s\\S]+?) are you sure you want to continue\\?$",
+      "replace": "这将会把你的宠物转化为 $1，确定要继续吗？"
+    },
+    {
+      "pattern": "^(.+?)'s friendship with (.+?) is too low\\s*<br><br>\\s*they don't want to go on a date\\.$",
+      "replace": "$1 和 $2 的亲密度还太低，<br><br>对方暂时不想约会呢。"
+    },
+    {
+      "pattern": "^(.+?) already has this accessory!$",
+      "replace": "$1 已经有这件配饰了！"
+    },
+    {
+      "pattern": "^Are you sure you want to unfriend ([\\s\\S]+?)\\?$",
+      "replace": "确定要和 $1 解除好友关系吗？"
+    },
+    {
+      "pattern": "^(.+?) is not old enough to go to hubchi!$",
+      "replace": "$1 的年龄还太小，暂时还不能去 Hubchi 哦！"
+    },
+    {
+      "pattern": "^(.+?) is too sleepy to go to HUBCHI!$",
+      "replace": "$1 太困了，先睡一觉再去 HUBCHI 吧！"
+    },
+    {
+      "pattern": "^Are you sure you want to place your order for <b>\\$(\\d+)</b>\\?$",
+      "replace": "确定要支付 <b>$$$1</b> 提交这个外卖订单吗？"
+    },
+    {
+      "pattern": "^(.+?) hasn't grown enough to age up<br><br>come back <b>(.+?)</b>$",
+      "replace": "$1 还没长到可以过生日进阶的时候呢<br><br>请 <b>$2</b> 再来吧"
+    },
+    {
+      "pattern": "^This will age up (.+?)<br>Are you sure\\?$",
+      "replace": "这会让 $1 长大进入下一阶段，<br>确定吗？"
+    },
+    {
+      "pattern": "^Are you sure you want to send (.+?) on a vacation\\?\\s*<br>\\s*it will cost you \\$(\\d+) and (.+?) will stay there until you decide to end their vacation <hr> <b>while on vacation, (.+?)'s needs will not drop</b>$",
+      "replace": "确定要送 $1 去度假吗？<br>这需要花费 $$$2，在结束度假之前，$3 都会留在度假地。<hr><b>度假期间，$4 的各项需求不会下降</b>"
+    },
+    {
+      "pattern": "^Are you sure you want to send ([\\s\\S]+?) back to their home planet\\?\\s*<br><br>\\s*They will move out and you'll receive a fresh new egg to raise\\.$",
+      "replace": "确定要送 $1 返回母星吗？<br><br>它会搬出去独立生活，之后你会收到一颗全新的宠物蛋继续养育。"
+    },
+    {
+      "pattern": "^Send it to your friend and they'll be able to add (.+?) as a friend using <b>Phone > Friend Codes > Input code</b>$",
+      "replace": "把代码发给好友后，对方就能通过 <b>手机 > 好友代码 > 输入代码</b> 添加 $1 为好友啦"
+    },
+    {
+      "pattern": "^Are you trying to add <div style=\"font-weight: bold\">([\\s\\S]+?)\\?</div> as a friend\\?$",
+      "replace": "确定要添加 <div style=\"font-weight: bold\">$1</div> 为好友吗？"
+    },
+    {
+      "pattern": "^Do you want to send friend request to<br><b>([\\s\\S]+?)\\?</b>$",
+      "replace": "要向 <b>$1</b> 发送好友申请吗？"
+    },
+    {
+      "pattern": "^(.+?) did <b style=\"color: #ff6e74\">not accept</b> (.+?)'s friend request$",
+      "replace": "$1 <b style=\"color: #ff6e74\">拒绝了</b> $2 的好友申请"
+    },
+    {
+      "pattern": "^(.+?) <b style=\"color: #87cf00\">accepted</b> (.+?)'s friend request!$",
+      "replace": "$1 <b style=\"color: #87cf00\">接受了</b> $2 的好友申请！"
+    },
+    {
+      "pattern": "^(.+?) is already friends with (.+?)!$",
+      "replace": "$1 和 $2 已经是好朋友啦！"
+    },
+    {
+      "pattern": "^(.+?) shouldn't spam (.+?)'s inbox!$",
+      "replace": "$1 别太频繁地给 $2 刷屏发消息啦！"
+    },
+    {
+      "pattern": "^enter your message for (.+?)$",
+      "replace": "输入想对 $1 说的话"
+    },
+    {
+      "pattern": "^Keep track of cards with the ([\\s\\S]+?) symbol and select them after the shuffle!$",
+      "replace": "盯紧带有 $1 标记的卡牌，洗牌结束后把它们找出来！"
+    },
+    {
+      "pattern": "^Keep track of the card with the ([\\s\\S]+?) symbol and select it after the shuffle!$",
+      "replace": "盯紧带有 $1 标记的那张卡牌，洗牌结束后把它挑出来！"
+    },
+    {
+      "pattern": "^(.+?) is the pioneer of the family!<br> come back when your family has grown!$",
+      "replace": "$1 是这个家族的初代先驱！<br>等家族开枝散叶后再回来看看吧！"
+    },
+    {
+      "pattern": "^enter friend code here\\.\\.\\.$",
+      "replace": "在这里输入好友代码……"
+    },
+    {
+      "pattern": "^Double jump to get all <br> ([\\s\\S]+?) <br> while avoiding <br> ([\\s\\S]+?)$",
+      "replace": "用二段跳收集全部 <br> $1 <br> 同时小心躲开 <br> $2"
+    },
+    {
+      "pattern": "^Catch as much (<img[^>]+>) while avoiding (<img[^>]+>)$",
+      "replace": "尽可能多接住 $1，同时小心躲开 $2！"
+    },
+    {
+      "pattern": "^Press the wash icon ([\\s\\S]+?) as much as possible before the timer runs out!$",
+      "replace": "倒计时结束前，疯狂点击清洗图标 $1！"
+    },
+    {
+      "pattern": "^Try to predict your opponents next stance ([\\s\\S]+?) and mimic them!$",
+      "replace": "猜出对手接下来的朝向 $1 并模仿它！"
+    },
+    {
+      "pattern": "^(.+?) is\\.\\.\\.$",
+      "replace": "$1 是……"
+    },
+    {
+      "pattern": "^January (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年1月$1日"
+    },
+    {
+      "pattern": "^February (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年2月$1日"
+    },
+    {
+      "pattern": "^March (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年3月$1日"
+    },
+    {
+      "pattern": "^April (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年4月$1日"
+    },
+    {
+      "pattern": "^May (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年5月$1日"
+    },
+    {
+      "pattern": "^June (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年6月$1日"
+    },
+    {
+      "pattern": "^July (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年7月$1日"
+    },
+    {
+      "pattern": "^August (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年8月$1日"
+    },
+    {
+      "pattern": "^September (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年9月$1日"
+    },
+    {
+      "pattern": "^October (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年10月$1日"
+    },
+    {
+      "pattern": "^November (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年11月$1日"
+    },
+    {
+      "pattern": "^December (\\d{1,2}) (\\d{4})$",
+      "replace": "$2年12月$1日"
+    },
+    {
+      "pattern": "^in (\\d+)d (\\d+)h (\\d+)m (\\d+)s$",
+      "replace": "$1天 $2小时 $3分 $4秒后"
+    },
+    {
+      "pattern": "^in (\\d+)d (\\d+)h (\\d+)m$",
+      "replace": "$1天 $2小时 $3分后"
+    },
+    {
+      "pattern": "^in (\\d+)d (\\d+)h$",
+      "replace": "$1天 $2小时后"
+    },
+    {
+      "pattern": "^in (\\d+)h (\\d+)m (\\d+)s$",
+      "replace": "$1小时 $2分 $3秒后"
+    },
+    {
+      "pattern": "^in (\\d+)h (\\d+)m$",
+      "replace": "$1小时 $2分后"
+    },
+    {
+      "pattern": "^in (\\d+)m (\\d+)s$",
+      "replace": "$1分 $2秒后"
+    },
+    {
+      "pattern": "^in (\\d+)d$",
+      "replace": "$1天后"
+    },
+    {
+      "pattern": "^in (\\d+)h$",
+      "replace": "$1小时后"
+    },
+    {
+      "pattern": "^in (\\d+)m$",
+      "replace": "$1分钟后"
+    },
+    {
+      "pattern": "^in (\\d+)s$",
+      "replace": "$1秒后"
+    },
+    {
+      "pattern": "^(\\d+)d (\\d+)h (\\d+)m (\\d+)s$",
+      "replace": "$1天 $2小时 $3分 $4秒"
+    },
+    {
+      "pattern": "^(\\d+)d (\\d+)h (\\d+)m$",
+      "replace": "$1天 $2小时 $3分"
+    },
+    {
+      "pattern": "^(\\d+)d (\\d+)h$",
+      "replace": "$1天 $2小时"
+    },
+    {
+      "pattern": "^(\\d+)h (\\d+)m (\\d+)s$",
+      "replace": "$1小时 $2分 $3秒"
+    },
+    {
+      "pattern": "^(\\d+)h (\\d+)m$",
+      "replace": "$1小时 $2分"
+    },
+    {
+      "pattern": "^(\\d+)m (\\d+)s$",
+      "replace": "$1分 $2秒"
+    },
+    {
+      "pattern": "^(\\d+)d$",
+      "replace": "$1天"
+    },
+    {
+      "pattern": "^(\\d+)h$",
+      "replace": "$1小时"
+    },
+    {
+      "pattern": "^(\\d+)m$",
+      "replace": "$1分"
+    },
+    {
+      "pattern": "^(\\d+)s$",
+      "replace": "$1秒"
+    },
+    {
+      "pattern": "^Born a few seconds ago$",
+      "replace": "出生于 刚刚"
+    },
+    {
+      "pattern": "^Born a minute ago$",
+      "replace": "出生于 1 分钟前"
+    },
+    {
+      "pattern": "^Born (\\d+) minutes ago$",
+      "replace": "出生于 $1 分钟前"
+    },
+    {
+      "pattern": "^Born an hour ago$",
+      "replace": "出生于 1 小时前"
+    },
+    {
+      "pattern": "^Born (\\d+) hours ago$",
+      "replace": "出生于 $1 小时前"
+    },
+    {
+      "pattern": "^Born a day ago$",
+      "replace": "出生于 1 天前"
+    },
+    {
+      "pattern": "^Born (\\d+) days ago$",
+      "replace": "出生于 $1 天前"
+    },
+    {
+      "pattern": "^Born a month ago$",
+      "replace": "出生于 1 个月前"
+    },
+    {
+      "pattern": "^Born (\\d+) months ago$",
+      "replace": "出生于 $1 个月前"
+    },
+    {
+      "pattern": "^Born a year ago$",
+      "replace": "出生于 1 年前"
+    },
+    {
+      "pattern": "^Born (\\d+) years ago$",
+      "replace": "出生于 $1 年前"
+    },
+    {
+      "pattern": "^refreshes in a few seconds$",
+      "replace": "几秒后刷新"
+    },
+    {
+      "pattern": "^refreshes in a minute$",
+      "replace": "1 分钟后刷新"
+    },
+    {
+      "pattern": "^refreshes in (\\d+) minutes$",
+      "replace": "$1 分钟后刷新"
+    },
+    {
+      "pattern": "^refreshes in an hour$",
+      "replace": "1 小时后刷新"
+    },
+    {
+      "pattern": "^refreshes in (\\d+) hours$",
+      "replace": "$1 小时后刷新"
+    },
+    {
+      "pattern": "^refreshes in a day$",
+      "replace": "1 天后刷新"
+    },
+    {
+      "pattern": "^refreshes in (\\d+) days$",
+      "replace": "$1 天后刷新"
+    },
+    {
+      "pattern": "^refreshes in a month$",
+      "replace": "1 个月后刷新"
+    },
+    {
+      "pattern": "^refreshes in (\\d+) months$",
+      "replace": "$1 个月后刷新"
+    },
+    {
+      "pattern": "^refreshes in a year$",
+      "replace": "1 年后刷新"
+    },
+    {
+      "pattern": "^refreshes in (\\d+) years$",
+      "replace": "$1 年后刷新"
+    },
+    {
+      "pattern": "^refreshes a few seconds ago$",
+      "replace": "刚刚刷新"
+    },
+    {
+      "pattern": "^for about a few seconds$",
+      "replace": "约几秒钟"
+    },
+    {
+      "pattern": "^for about a minute$",
+      "replace": "约 1 分钟"
+    },
+    {
+      "pattern": "^for about (\\d+) minutes$",
+      "replace": "约 $1 分钟"
+    },
+    {
+      "pattern": "^for about an hour$",
+      "replace": "约 1 小时"
+    },
+    {
+      "pattern": "^for about (\\d+) hours$",
+      "replace": "约 $1 小时"
+    },
+    {
+      "pattern": "^for about a day$",
+      "replace": "约 1 天"
+    },
+    {
+      "pattern": "^for about (\\d+) days$",
+      "replace": "约 $1 天"
+    },
+    {
+      "pattern": "^for about a month$",
+      "replace": "约 1 个月"
+    },
+    {
+      "pattern": "^for about (\\d+) months$",
+      "replace": "约 $1 个月"
+    },
+    {
+      "pattern": "^for about a year$",
+      "replace": "约 1 年"
+    },
+    {
+      "pattern": "^for about (\\d+) years$",
+      "replace": "约 $1 年"
+    },
+    {
+      "pattern": "^in a few seconds$",
+      "replace": "几秒后"
+    },
+    {
+      "pattern": "^in a minute$",
+      "replace": "1 分钟后"
+    },
+    {
+      "pattern": "^in (\\d+) minutes$",
+      "replace": "$1 分钟后"
+    },
+    {
+      "pattern": "^in an hour$",
+      "replace": "1 小时后"
+    },
+    {
+      "pattern": "^in (\\d+) hours$",
+      "replace": "$1 小时后"
+    },
+    {
+      "pattern": "^in a day$",
+      "replace": "1 天后"
+    },
+    {
+      "pattern": "^in (\\d+) days$",
+      "replace": "$1 天后"
+    },
+    {
+      "pattern": "^in a month$",
+      "replace": "1 个月后"
+    },
+    {
+      "pattern": "^in (\\d+) months$",
+      "replace": "$1 个月后"
+    },
+    {
+      "pattern": "^in a year$",
+      "replace": "1 年后"
+    },
+    {
+      "pattern": "^in (\\d+) years$",
+      "replace": "$1 年后"
+    },
+    {
+      "pattern": "^a few seconds ago$",
+      "replace": "刚刚"
+    },
+    {
+      "pattern": "^a minute ago$",
+      "replace": "1 分钟前"
+    },
+    {
+      "pattern": "^(\\d+) minutes ago$",
+      "replace": "$1 分钟前"
+    },
+    {
+      "pattern": "^an hour ago$",
+      "replace": "1 小时前"
+    },
+    {
+      "pattern": "^(\\d+) hours ago$",
+      "replace": "$1 小时前"
+    },
+    {
+      "pattern": "^a day ago$",
+      "replace": "1 天前"
+    },
+    {
+      "pattern": "^(\\d+) days ago$",
+      "replace": "$1 天前"
+    },
+    {
+      "pattern": "^a month ago$",
+      "replace": "1 个月前"
+    },
+    {
+      "pattern": "^(\\d+) months ago$",
+      "replace": "$1 个月前"
+    },
+    {
+      "pattern": "^a year ago$",
+      "replace": "1 年前"
+    },
+    {
+      "pattern": "^(\\d+) years ago$",
+      "replace": "$1 年前"
+    },
+    {
+      "pattern": "^a few seconds$",
+      "replace": "几秒钟"
+    },
+    {
+      "pattern": "^a minute$",
+      "replace": "1 分钟"
+    },
+    {
+      "pattern": "^an hour$",
+      "replace": "1 小时"
+    },
+    {
+      "pattern": "^a day$",
+      "replace": "1 天"
+    },
+    {
+      "pattern": "^(\\d+) days$",
+      "replace": "$1 天"
+    },
+    {
+      "pattern": "^a month$",
+      "replace": "1 个月"
+    },
+    {
+      "pattern": "^(\\d+) months$",
+      "replace": "$1 个月"
+    },
+    {
+      "pattern": "^a year$",
+      "replace": "1 年"
+    },
+    {
+      "pattern": "^(\\d+) years$",
+      "replace": "$1 年"
+    }
+  ]
+}

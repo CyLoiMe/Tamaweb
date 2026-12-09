@@ -1,0 +1,457 @@
+/* i18n/i18n.js — Tamaweb 中文翻译层
+ * 由 index.html 中唯一的一行 <script src="i18n/i18n.js"> 引入。
+ * 原则：只改 textNode.nodeValue（及安全属性），或在渲染进入 DOM 前按明确词条/模板替换；
+ * 禁止 innerHTML；不翻译用户输入/宠物名/好友名；不写模糊猜测匹配。
+ */
+(function () {
+  'use strict';
+
+  var DICT_URL = 'i18n/zh-CN.json';
+  var SKIP_TAGS = new Set(['SCRIPT', 'STYLE', 'INPUT', 'TEXTAREA']);
+  var SKIP_CLOSEST = '.persona-avatar, .family-tree__member-container small, .user-id span, .credit-author, .word-option, [data-i18n-skip]';
+
+  var dict = { exact: {}, templates: [] };
+  var ready = false;
+  var started = false;
+  var isApplying = false;
+
+  function hasOwn(obj, key) {
+    return Object.prototype.hasOwnProperty.call(obj, key);
+  }
+
+  function normalizeText(str) {
+    return String(str).replace(/\s+/g, ' ').trim();
+  }
+
+  function collectProtectedNames() {
+    var set = new Set();
+    try {
+      if (typeof App === 'undefined') return set;
+      if (App.userName) set.add(String(App.userName).trim());
+      if (App.petDefinition && App.petDefinition.name) set.add(String(App.petDefinition.name).trim());
+      if (App.pet && App.pet.petDefinition && App.pet.petDefinition.name) {
+        set.add(String(App.pet.petDefinition.name).trim());
+      }
+      var friends = App.petDefinition && App.petDefinition.friends;
+      if (Array.isArray(friends)) {
+        for (var i = 0; i < friends.length; i++) {
+          if (friends[i] && friends[i].name) set.add(String(friends[i].name).trim());
+        }
+      }
+      var family = App.petDefinition && App.petDefinition.family;
+      if (Array.isArray(family)) {
+        for (var j = 0; j < family.length; j++) {
+          var pair = family[j];
+          if (Array.isArray(pair)) {
+            for (var k = 0; k < pair.length; k++) {
+              if (pair[k] && pair[k].name) set.add(String(pair[k].name).trim());
+            }
+          }
+        }
+      }
+      var animals = App.animals && App.animals.list;
+      if (Array.isArray(animals)) {
+        for (var a = 0; a < animals.length; a++) {
+          if (animals[a] && animals[a].name) set.add(String(animals[a].name).trim());
+        }
+      }
+    } catch (_) {}
+    return set;
+  }
+
+  // Matches exact nouns paired with seed/spawn labels or (xN) counts without guessing unknown nouns.
+  function translateExactWithCount(key, protectedNames) {
+    var m = key.match(/^(?:(★)\s+)?(.+?)\s+(seeds|spawn)\s*\(x(\d+|∞)\)$/);
+    if (m && !protectedNames.has(m[2]) && hasOwn(dict.exact, m[2])) {
+      var seedWord = dict.exact[m[3]] || m[3];
+      return (m[1] ? m[1] + ' ' : '') + dict.exact[m[2]] + seedWord + ' (x' + m[4] + ')';
+    }
+
+    m = key.match(/^(?:(★)\s+)?(.+?)\s*\(x(\d+|∞)\)$/);
+    if (m && !protectedNames.has(m[2]) && hasOwn(dict.exact, m[2])) {
+      return (m[1] ? m[1] + ' ' : '') + dict.exact[m[2]] + ' (x' + m[3] + ')';
+    }
+
+    m = key.match(/^#(\d+)\s+(.+)$/);
+    if (m && !protectedNames.has(m[2]) && hasOwn(dict.exact, m[2])) {
+      return '#' + m[1] + ' ' + dict.exact[m[2]];
+    }
+
+    return null;
+  }
+
+  function translateString(raw, protectedNames, skipProtectedCheck) {
+    if (raw === null || raw === undefined) return raw;
+    var str = String(raw);
+    var key = normalizeText(str);
+    if (!key) return str;
+
+    var names = protectedNames || collectProtectedNames();
+    if (!skipProtectedCheck && names.has(key)) return str;
+
+    if (hasOwn(dict.exact, key)) {
+      return dict.exact[key];
+    }
+
+    var withCount = translateExactWithCount(key, names);
+    if (withCount !== null) {
+      return withCount;
+    }
+
+    for (var i = 0; i < dict.templates.length; i++) {
+      var t = dict.templates[i];
+      if (t.re.test(key)) {
+        return key.replace(t.re, t.replace);
+      }
+    }
+
+    return str;
+  }
+
+  function shouldSkipTextNode(textNode) {
+    var parent = textNode.parentElement;
+    if (!parent || SKIP_TAGS.has(parent.tagName)) return true;
+    if (parent.closest(SKIP_CLOSEST)) return true;
+
+    // Post Office letter composer: translate initial placeholder inside <i>, skip user-composed English words.
+    var letterText = parent.closest('#text');
+    if (letterText && !parent.closest('i')) return true;
+
+    // Hubchi listing owner handle immediately follows a user-circle icon.
+    var prevEl = textNode.previousSibling;
+    if (prevEl && prevEl.nodeType === 1 && prevEl.classList && prevEl.classList.contains('fa-user-circle')) {
+      return true;
+    }
+
+    return false;
+  }
+
+  function applyNode(textNode, protectedNames) {
+    if (!textNode || textNode.nodeType !== 3) return;
+    if (shouldSkipTextNode(textNode)) return;
+
+    var raw = textNode.nodeValue;
+    if (!raw || !raw.trim()) return;
+
+    var names = protectedNames || collectProtectedNames();
+    var translated = translateString(raw, names, false);
+    if (translated === raw || translated === normalizeText(raw) && !hasOwn(dict.exact, translated)) {
+      return;
+    }
+
+    // Preserve a single spacing boundary next to sibling icons/badges without keeping raw newlines.
+    var lead = /^\s/.test(raw) ? ' ' : '';
+    var trail = /\s$/.test(raw) ? ' ' : '';
+    var nextVal = lead + translated + trail;
+    if (nextVal !== raw) {
+      textNode.nodeValue = nextVal;
+    }
+  }
+
+  function applyElementAttributes(el, protectedNames) {
+    if (!el || el.nodeType !== 1) return;
+    var names = protectedNames || collectProtectedNames();
+    var attrs = ['title', 'placeholder'];
+    for (var i = 0; i < attrs.length; i++) {
+      var attr = attrs[i];
+      if (!el.hasAttribute(attr)) continue;
+      var val = el.getAttribute(attr);
+      if (!val || !val.trim()) continue;
+      var translated = translateString(val, names, false);
+      if (translated !== val) {
+        el.setAttribute(attr, translated);
+      }
+    }
+  }
+
+  // Reconstruct contiguous .random-letter-bounce spans (spooky quotes / thereminder mail) without innerHTML.
+  function applyBounceGroups(root, protectedNames) {
+    if (!root || !root.querySelectorAll) return;
+    var containers = new Set();
+    var bounces = root.querySelectorAll('.random-letter-bounce');
+    if (root.classList && root.classList.contains('random-letter-bounce') && root.parentElement) {
+      containers.add(root.parentElement);
+    }
+    for (var i = 0; i < bounces.length; i++) {
+      if (bounces[i].parentElement) containers.add(bounces[i].parentElement);
+    }
+
+    containers.forEach(function (container) {
+      var children = Array.from(container.childNodes);
+      var run = [];
+
+      function flushRun() {
+        if (run.length === 0) return;
+        var joined = run.map(function (el) { return el.textContent; }).join('');
+        var translated = translateString(joined, protectedNames, true);
+        if (translated !== joined) {
+          var chars = Array.from(translated);
+          var templateStyle = run[0].getAttribute('style') || '';
+          var frag = document.createDocumentFragment();
+          for (var c = 0; c < chars.length; c++) {
+            var span = document.createElement('span');
+            span.className = 'random-letter-bounce';
+            span.setAttribute('style', run[c] ? (run[c].getAttribute('style') || templateStyle) : templateStyle);
+            span.textContent = chars[c];
+            frag.appendChild(span);
+          }
+          container.insertBefore(frag, run[0]);
+          for (var r = 0; r < run.length; r++) {
+            container.removeChild(run[r]);
+          }
+        }
+        run = [];
+      }
+
+      for (var j = 0; j < children.length; j++) {
+        var child = children[j];
+        if (child.nodeType === 1 && child.classList && child.classList.contains('random-letter-bounce')) {
+          run.push(child);
+        } else {
+          flushRun();
+        }
+      }
+      flushRun();
+    });
+  }
+
+  function translate(root) {
+    if (!root || (root.nodeType !== 1 && root.nodeType !== 9)) return;
+    var protectedNames = collectProtectedNames();
+    applyBounceGroups(root, protectedNames);
+
+    if (root.nodeType === 1) {
+      applyElementAttributes(root, protectedNames);
+    }
+    if (root.querySelectorAll) {
+      var attrNodes = root.querySelectorAll('[title], [placeholder]');
+      for (var i = 0; i < attrNodes.length; i++) {
+        applyElementAttributes(attrNodes[i], protectedNames);
+      }
+    }
+
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    var node;
+    while ((node = walker.nextNode())) {
+      applyNode(node, protectedNames);
+    }
+  }
+
+  function extractCleanButtonTitle(btn) {
+    if (!btn) return '';
+    var clone = btn.cloneNode(true);
+    var badges = clone.querySelectorAll('.badge');
+    for (var i = 0; i < badges.length; i++) {
+      badges[i].remove();
+    }
+    return clone.textContent.trim();
+  }
+
+  function installRenderHooks() {
+    if (typeof UI !== 'undefined' && UI.genericListContainer && !UI.genericListContainer.__i18nWrapped) {
+      var origGenericList = UI.genericListContainer;
+      UI.genericListContainer = function (backFn, backFnTitle) {
+        var title = backFnTitle;
+        if (title) {
+          title = translateString(title);
+        } else if (UI.lastClickedButton) {
+          var extracted = extractCleanButtonTitle(UI.lastClickedButton);
+          if (extracted) title = translateString(extracted);
+        }
+        return origGenericList.call(this, backFn, title);
+      };
+      UI.genericListContainer.__i18nWrapped = true;
+    }
+
+    if (typeof App !== 'undefined') {
+      if (App.displayList && !App.displayList.__i18nWrapped) {
+        var origDisplayList = App.displayList;
+        App.displayList = function (listItems, backFn, backFnTitle) {
+          var protectedNames = collectProtectedNames();
+          var nextTitle = backFnTitle ? translateString(backFnTitle, protectedNames) : backFnTitle;
+          var nextItems = Array.isArray(listItems)
+            ? listItems.map(function (item) {
+                if (!item || typeof item !== 'object' || typeof item.name !== 'string') return item;
+                var translatedName = translateString(item.name, protectedNames);
+                if (translatedName === item.name) return item;
+                return Object.assign({}, item, { name: translatedName });
+              })
+            : listItems;
+          return origDisplayList.call(this, nextItems, backFn, nextTitle);
+        };
+        App.displayList.__i18nWrapped = true;
+      }
+
+      if (App.displayPopup && !App.displayPopup.__i18nWrapped) {
+        var origDisplayPopup = App.displayPopup;
+        App.displayPopup = function (content, ms, onEndFn, isReveal) {
+          var nextContent = typeof content === 'string' ? translateString(content) : content;
+          return origDisplayPopup.call(this, nextContent, ms, onEndFn, isReveal);
+        };
+        App.displayPopup.__i18nWrapped = true;
+      }
+
+      if (App.displayConfirm && !App.displayConfirm.__i18nWrapped) {
+        var origDisplayConfirm = App.displayConfirm;
+        App.displayConfirm = function (text, buttons) {
+          // Only translate text pre-DOM; App.displayConfirm checks def.name == "back" to add .back-btn.
+          var nextText = typeof text === 'string' ? translateString(text) : text;
+          return origDisplayConfirm.call(this, nextText, buttons);
+        };
+        App.displayConfirm.__i18nWrapped = true;
+      }
+
+      if (App.displayPrompt && !App.displayPrompt.__i18nWrapped) {
+        var origDisplayPrompt = App.displayPrompt;
+        App.displayPrompt = function (text, buttons, defaultValue, inputType, placeholder) {
+          var nextText = typeof text === 'string' ? translateString(text) : text;
+          var nextPlaceholder = typeof placeholder === 'string' ? translateString(placeholder) : placeholder;
+          return origDisplayPrompt.call(this, nextText, buttons, defaultValue, inputType, nextPlaceholder);
+        };
+        App.displayPrompt.__i18nWrapped = true;
+      }
+
+      if (App.displaySlider && !App.displaySlider.__i18nWrapped) {
+        var origDisplaySlider = App.displaySlider;
+        App.displaySlider = function (listItems, activeIndex, options, additionalText) {
+          var protectedNames = collectProtectedNames();
+          var nextOptions = options && typeof options === 'object'
+            ? Object.assign({}, options, typeof options.accept === 'string' ? { accept: translateString(options.accept, protectedNames) } : {})
+            : options;
+          var nextAdditional = typeof additionalText === 'string' ? translateString(additionalText, protectedNames) : additionalText;
+          var nextItems = Array.isArray(listItems)
+            ? listItems.map(function (item) {
+                if (!item || typeof item !== 'object') return item;
+                var patch = null;
+                if (typeof item.acceptLabel === 'string') {
+                  var tl = translateString(item.acceptLabel, protectedNames);
+                  if (tl !== item.acceptLabel) {
+                    patch = patch || Object.assign({}, item);
+                    patch.acceptLabel = tl;
+                  }
+                }
+                if (typeof item.shortName === 'string') {
+                  var ts = translateString(item.shortName, protectedNames);
+                  if (ts !== item.shortName) {
+                    patch = patch || Object.assign({}, item);
+                    patch.shortName = ts;
+                  }
+                }
+                return patch || item;
+              })
+            : listItems;
+          return origDisplaySlider.call(this, nextItems, activeIndex, nextOptions, nextAdditional);
+        };
+        App.displaySlider.__i18nWrapped = true;
+      }
+
+      if (App.displayMessageBubble && !App.displayMessageBubble.__i18nWrapped) {
+        var origDisplayBubble = App.displayMessageBubble;
+        App.displayMessageBubble = function (content, icon, pitch) {
+          var nextContent = content;
+          if (typeof content === 'string') {
+            var isPlaydateWant = App.petDefinition && App.petDefinition.stats &&
+              App.petDefinition.stats.current_want && App.petDefinition.stats.current_want.type === 'playdate';
+            var protectedNames = collectProtectedNames();
+            if (!isPlaydateWant || !protectedNames.has(normalizeText(content))) {
+              nextContent = translateString(content, protectedNames);
+            }
+          }
+          return origDisplayBubble.call(this, nextContent, icon, pitch);
+        };
+        App.displayMessageBubble.__i18nWrapped = true;
+      }
+    }
+
+    if (typeof Activities !== 'undefined' && Activities.enterDialog && !Activities.enterDialog.__i18nWrapped) {
+      var origEnterDialog = Activities.enterDialog;
+      Activities.enterDialog = function (speakerPetDef, text) {
+        var nextText = typeof text === 'string' ? translateString(text) : text;
+        return origEnterDialog.call(this, speakerPetDef, nextText);
+      };
+      Activities.enterDialog.__i18nWrapped = true;
+    }
+
+    if (typeof window !== 'undefined' && window.confirm && !window.confirm.__i18nWrapped) {
+      var origConfirm = window.confirm.bind(window);
+      window.confirm = function (message) {
+        var nextMsg = typeof message === 'string' ? translateString(message) : message;
+        return origConfirm(nextMsg);
+      };
+      window.confirm.__i18nWrapped = true;
+    }
+  }
+
+  function runSafe(fn) {
+    if (isApplying) return;
+    isApplying = true;
+    try {
+      fn();
+    } finally {
+      isApplying = false;
+    }
+  }
+
+  function start() {
+    if (started) return;
+    started = true;
+
+    installRenderHooks();
+    runSafe(function () {
+      translate(document.body);
+    });
+
+    new MutationObserver(function (muts) {
+      if (isApplying) return;
+      runSafe(function () {
+        var protectedNames = collectProtectedNames();
+        for (var i = 0; i < muts.length; i++) {
+          var m = muts[i];
+          if (m.type === 'childList') {
+            m.addedNodes.forEach(function (n) {
+              if (n.nodeType === 1) translate(n);
+              else if (n.nodeType === 3) applyNode(n, protectedNames);
+            });
+          } else if (m.type === 'characterData') {
+            applyNode(m.target, protectedNames);
+          } else if (m.type === 'attributes') {
+            applyElementAttributes(m.target, protectedNames);
+          }
+        }
+      });
+    }).observe(document.body, {
+      childList: true,
+      subtree: true,
+      characterData: true,
+      attributes: true,
+      attributeFilter: ['title', 'placeholder']
+    });
+
+    console.log('[i18n] 翻译层已启动，词条数：' + Object.keys(dict.exact).length);
+  }
+
+  window.addEventListener('load', function () {
+    if (ready) {
+      installRenderHooks();
+      runSafe(function () {
+        translate(document.body);
+      });
+    }
+  });
+
+  fetch(DICT_URL)
+    .then(function (r) { return r.json(); })
+    .then(function (data) {
+      dict.exact = data.exact || {};
+      dict.templates = (data.templates || []).map(function (t) {
+        return { pattern: t.pattern, re: new RegExp(t.pattern), replace: t.replace };
+      });
+      ready = true;
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', start);
+      } else {
+        start();
+      }
+    })
+    .catch(function (e) { console.error('[i18n] 词典加载失败：', e); });
+})();
