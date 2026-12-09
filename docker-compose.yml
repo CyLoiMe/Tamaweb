@@ -1,0 +1,22 @@
+services:
+  tamaweb:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: tamaweb-zh:latest
+    container_name: tamaweb
+    restart: unless-stopped
+    ports:
+      - "${TAMAWEB_PORT:-8080}:80"
+    environment:
+      # 可选访问口令：留空/不配置则所有人可直接访问；设置后需通过 ?__enter=<口令> 访问
+      ENTER_TOKEN: ${ENTER_TOKEN:-}
+      # 口令 Cookie 有效天数（默认 30 天；Chrome/Edge 上限为 400 天；启用首页访问自动续期）
+      ENTER_TTL_DAYS: ${ENTER_TTL_DAYS:-30}
+    read_only: true
+    tmpfs:
+      - /var/cache/nginx:rw,noexec,nosuid,size=32m
+      - /var/run:rw,noexec,nosuid,size=8m
+      - /tmp:rw,noexec,nosuid,size=8m
+    security_opt:
+      - no-new-privileges:true

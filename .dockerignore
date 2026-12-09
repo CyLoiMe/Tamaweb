@@ -1,0 +1,23 @@
+.git/
+.git
+.gitignore
+.github/
+.vscode/
+.zed/
+.pm/
+.commandcode/
+AGENTS.md
+CLAUDE.md
+README.md
+TERMS_OF_USE.md
+LICENSE
+docs/
+scripts/
+node_modules/
+character - Copy/
+*.pdn
+*.flp
+*.zip
+Dockerfile
+docker-compose.yml
+.dockerignore
