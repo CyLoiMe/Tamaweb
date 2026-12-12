@@ -8,7 +8,26 @@
 
   var DICT_URL = 'i18n/zh-CN.json';
   var SKIP_TAGS = new Set(['SCRIPT', 'STYLE', 'INPUT', 'TEXTAREA']);
-  var SKIP_CLOSEST = '.persona-avatar, .family-tree__member-container small, .user-id span, .credit-author, .word-option, [data-i18n-skip]';
+  var SKIP_CLOSEST = '.persona-avatar, .family-tree__member-container small, .credit-author, .word-option, [data-i18n-skip]';
+
+  // 上游像素字体（Pixel/PixelOld）没有 CJK 字形；追加 Fusion Pixel 作为中文回退，
+  // 保证游戏原有的像素字体风格。字体文件与 OFL 许可见 i18n/fonts/。
+  var CJK_FONT_FAMILY = 'Fusion Pixel';
+  var FONT_CSS = "@font-face{font-family:'" + CJK_FONT_FAMILY + "';" +
+    "src:url('i18n/fonts/fusion-pixel-12px-proportional-zh_hans.woff2') format('woff2');" +
+    "font-display:swap;}" +
+    "html,body,button,input,textarea,select{" +
+    "font-family:'PixelOld','Pixel','" + CJK_FONT_FAMILY + "',serif;}";
+
+  function installFont() {
+    if (document.getElementById('i18n-font')) return;
+    var style = document.createElement('style');
+    style.id = 'i18n-font';
+    style.textContent = FONT_CSS;
+    (document.head || document.documentElement).appendChild(style);
+  }
+
+  installFont();
 
   var dict = { exact: {}, templates: [] };
   var ready = false;
@@ -116,6 +135,11 @@
     // Post Office letter composer: translate initial placeholder inside <i>, skip user-composed English words.
     var letterText = parent.closest('#text');
     if (letterText && !parent.closest('i')) return true;
+
+    // User UID block: keep the generated alphanumeric id untouched, but let labels
+    // such as play time inside the same .user-id container be translated.
+    var uidParent = parent.closest('.user-id');
+    if (uidParent && /^[A-Za-z0-9]{4,}$/.test(normalizeText(textNode.nodeValue))) return true;
 
     // Hubchi listing owner handle immediately follows a user-circle icon.
     var prevEl = textNode.previousSibling;
