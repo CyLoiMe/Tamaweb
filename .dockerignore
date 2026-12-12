@@ -9,6 +9,8 @@
 AGENTS.md
 CLAUDE.md
 README.md
+README.zh-CN.md
+i18n/*.sh
 TERMS_OF_USE.md
 LICENSE
 docs/

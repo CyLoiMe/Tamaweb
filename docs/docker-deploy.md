@@ -10,9 +10,10 @@
 |---|---|
 | `Dockerfile` | 基于 `nginx:1.27-alpine` 构建静态站点镜像，注入入口脚本、复制静态资源并内置 `/healthz` 健康检查 |
 | `docker/99-tamaweb-enter.sh` | 容器启动脚本：根据环境变量在 `tmpfs` 中动态生成或关闭 `__enter` 口令鉴权配置（兼容只读容器） |
-| `.dockerignore` | 排除 `.git`、`AGENTS.md`、`CLAUDE.md`、`docs/`、`scripts/`、`.pdn`/`.flp` 源文件等，防止开发或私有文件进入镜像 |
+| `.dockerignore` | 排除 `.git`、`AGENTS.md`、`CLAUDE.md`、`docs/`、`scripts/`、`README*.md`、`i18n/*.sh`、`.pdn`/`.flp` 源文件等，防止开发或私有文件进入镜像 |
 | `docker/nginx.conf` | Nginx 站点配置：开启 UTF-8、Gzip 压缩、`.webmanifest` / `.otf` MIME 支持、分类型缓存策略、基础安全响应头及引用可选 `__enter` 鉴权 |
 | `docker-compose.yml` | Compose 编排文件：默认映射宿主机 `8080` 端口，支持可选 `ENTER_TOKEN` / `ENTER_TTL_DAYS` 环境变量，启用 `read_only` 只读根文件系统 |
+| `docker/update.sh` | 一键更新已部署实例：拉取 GHCR 最新镜像（或本地重建）、重建容器并执行健康检查 |
 
 ---
 
@@ -174,7 +175,33 @@ server {
 
 ---
 
-## 六、常用运维与验证命令
+## 六、更新已部署实例
+
+推送到 `main` 后，GitHub Actions（`.github/workflows/docker.yml`）会自动构建镜像并推送到
+GHCR：`ghcr.io/cyloime/tamaweb:latest`。服务器上执行：
+
+```bash
+docker/update.sh
+```
+
+脚本会拉取最新镜像、重建容器并做健康检查；健康检查失败时会输出回滚命令。
+
+| 命令 | 作用 |
+|---|---|
+| `docker/update.sh` | 拉取 GHCR 最新镜像并重启（默认） |
+| `docker/update.sh --build` | 从当前源码重新构建并重启 |
+| `docker/update.sh --git --build` | 先 `git pull`，再重新构建 |
+| `docker/update.sh --prune` | 更新成功后清理悬空镜像 |
+
+- 私有镜像需先登录：`docker login ghcr.io -u <用户名> -p <Token>`。
+- 若脚本没有执行权限（Windows 提交后可能出现），改用 `bash docker/update.sh` 运行。
+- 可通过环境变量覆盖默认值：`TAMAWEB_IMAGE`、`TAMAWEB_CONTAINER`、`TAMAWEB_PORT`。
+- 仅修改 `ENTER_TOKEN` 等环境变量时无需重建镜像，执行 `docker compose up -d` 即可。
+- 服务器上没有完整仓库时，只需保持 `docker-compose.yml` 与 `docker/update.sh` 的相对位置即可运行。
+
+---
+
+## 七、常用运维与验证命令
 
 ```bash
 # 查看容器运行状态与健康状态（healthy 即正常）
