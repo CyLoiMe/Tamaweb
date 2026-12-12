@@ -1,3 +1,6 @@
+<!-- i18n:readme-banner -->
+> **简体中文说明**：[README.zh-CN.md](./README.zh-CN.md) — 本仓库是 [Tamaweb](https://github.com/autosam/Tamaweb) 的简体中文本地化分支。
+
 ![Tamaweb](https://img.itch.zone/aW1nLzIwNjE0MTY1LnBuZw==/original/GkKbBT.png)
 
 ### Tamaweb is a feature-rich virtual pet game.
