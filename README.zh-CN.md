@@ -49,10 +49,11 @@ docker/update.sh
 |---|---|
 | `i18n/i18n.js` | 翻译层：注入字体、翻译文本节点、包装渲染函数 |
 | `i18n/zh-CN.json` | 词典：`exact` 精确词条 + `templates` 动态模板 |
+| `i18n/gm.js` | 本地 GM 控制台，仅 `?gm=1` 时加载 |
 | `i18n/fonts/` | 中文像素字体、OFL 许可与版本信息 |
 | `i18n/update-font.sh` | 更新字体到上游最新 release（`--check` 仅检查） |
 | `docker/` | Nginx 配置、`__enter` 启动脚本、部署更新脚本 |
-| `docs/` | 部署与本地化文档 |
+| `docs/` | 部署、字体与 GM 文档 |
 
 ## 本地化说明
 
@@ -61,6 +62,11 @@ docker/update.sh
 - 动态文本使用正则模板，变量通过捕获组回填。
 - 中文由 Fusion Pixel 像素字体渲染，拉丁字符仍使用上游 `Pixel` / `PixelOld`。
 - 字体版本记录在 `i18n/fonts/version.json`，更新方式见 [docs/fonts.md](docs/fonts.md)。
+
+## 本地 GM（开发者）
+
+仅供本地调试：访问 `?gm=1` 打开 GM 面板，可修改金币、需求数值、消耗速度倍率与死亡计时。
+正常玩家界面没有入口，配置只保存在当前浏览器。详见 [docs/gm.md](docs/gm.md)。
 
 ## 已知限制
 

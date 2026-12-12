@@ -29,6 +29,22 @@
 
   installFont();
 
+  // 本地 GM 控制台：只有显式带 ?gm=1 或 #gm 时才加载，正常玩家看不到入口。
+  // 详见 docs/gm.md。
+  function loadGmIfRequested() {
+    var search = window.location.search || '';
+    var hash = window.location.hash || '';
+    var requested =
+      /[?&]gm=1(?:&|$)/.test(search) || hash === '#gm' || hash === '#gm=1';
+    if (!requested) return;
+    var script = document.createElement('script');
+    script.src = 'i18n/gm.js';
+    script.async = false;
+    (document.head || document.documentElement).appendChild(script);
+  }
+
+  loadGmIfRequested();
+
   var dict = { exact: {}, templates: [] };
   var ready = false;
   var started = false;
