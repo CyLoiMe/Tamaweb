@@ -171,7 +171,7 @@ server {
 
 1. **HTTPS 与安装为应用**：浏览器要求在 `https://`（或本机 `http://localhost`）下才能正常注册 `service-worker.js` 与弹出 PWA“添加到主屏幕”安装提示；如果仅通过公网 HTTP IP 访问，游戏可正常游玩但无法启用离线 PWA 缓存。
 2. **Nginx 缓存策略**：[docker/nginx.conf](../docker/nginx.conf) 默认对 `index.html`、`service-worker.js`、`i18n/*` 及 `.js` / `.css` 设置 `Cache-Control: no-cache, must-revalidate`（基于 ETag 协商校验），对图片、音频、字体资源设置 7 天缓存（`max-age=604800`）。
-3. **仅更新词典（未变更上游版本号）时**：由于上游 `service-worker.js` 采用按 `VERSION`（`src/Version.js`）区分缓存名的离线优先策略，若用户端已注册旧 Service Worker，更新镜像后玩家可能需要强刷页面（`Ctrl+Shift+R` / 清站点缓存）或等待新版本发布触发新 `CACHE_NAME`。
+3. **仅更新词典或字体时**：镜像构建会把 `i18n/` 内容哈希并入 Service Worker 缓存名（如 `tamaweb-zh-<hash>-<版本>`），更新镜像后旧缓存会自动失效，玩家刷新一次即可加载新的翻译层与字体。使用本地静态服务器（非镜像）开发时不受此处理影响，修改 `i18n/` 后需在浏览器 DevTools 中注销 Service Worker 或清除站点数据再验证。
 
 ---
 

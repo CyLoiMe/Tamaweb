@@ -67,3 +67,7 @@ Windows 请在 Git Bash 或 WSL 中执行。
     // "loaded"
 
 或查看 `document.fonts.check('12px "Fusion Pixel"')` 的返回值。
+
+若中文仍显示为系统字体，通常是浏览器缓存了旧的 `i18n.js`（上游 Service Worker
+采用离线优先策略）。在 DevTools → Application 中注销 Service Worker、清除站点数据后刷新；
+Docker 镜像会把 `i18n/` 内容哈希并入 Service Worker 缓存名，部署更新时自动失效。
