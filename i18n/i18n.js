@@ -29,18 +29,99 @@
 
   installFont();
 
-  // 本地 GM 控制台：只有显式带 ?gm=1 或 #gm 时才加载，正常玩家看不到入口。
+  // 本地 GM：面板只在显式带 ?gm=1 / #gm 且当前是桌面版页面时加载。
+  // 已开启的速度倍率由 gm-runtime.js 在普通页面继续应用。
   // 详见 docs/gm.md。
-  function loadGmIfRequested() {
+  var GM_CONFIG_KEY = 'tamaweb_gm_config_v1';
+
+  function isDesktopPage() {
+    var width = window.innerWidth || document.documentElement.clientWidth || 0;
+    var coarse = window.matchMedia
+      ? window.matchMedia('(pointer: coarse)').matches
+      : false;
+    var touch = (navigator.maxTouchPoints || 0) > 0 || coarse;
+    if (!touch) return true;
+
+    var screenWidth = window.screen && window.screen.width
+      ? window.screen.width
+      : width;
+    var screenHeight = window.screen && window.screen.height
+      ? window.screen.height
+      : width;
+    var shortSide = Math.min(screenWidth, screenHeight);
+    if (shortSide >= 600) return true;
+
+    // 手机开启“桌面版网站”后 viewport meta 会被忽略，布局宽度约 980px；
+    // 普通手机横屏一般不超过 960px。
+    return width >= 960;
+  }
+
+  function gmEnabled() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(GM_CONFIG_KEY) || 'null');
+      return Boolean(saved && saved.enabled === true);
+    } catch (e) {
+      return false;
+    }
+  }
+
+  function gmRequested() {
     var search = window.location.search || '';
     var hash = window.location.hash || '';
-    var requested =
-      /[?&]gm=1(?:&|$)/.test(search) || hash === '#gm' || hash === '#gm=1';
-    if (!requested) return;
+    return /[?&]gm=1(?:&|$)/.test(search) || hash === '#gm' || hash === '#gm=1';
+  }
+
+  function injectScript(id, src) {
+    if (document.getElementById(id)) return;
     var script = document.createElement('script');
-    script.src = 'i18n/gm.js';
+    script.id = id;
+    script.src = src;
     script.async = false;
     (document.head || document.documentElement).appendChild(script);
+  }
+
+  function loadGmRuntime(callback) {
+    if (window.__tamawebGmRuntime) {
+      if (callback) callback();
+      return;
+    }
+    injectScript('i18n-gm-runtime-script', 'i18n/gm-runtime.js');
+    if (!callback) return;
+
+    var attempts = 0;
+    var timer = setInterval(function () {
+      if (window.__tamawebGmRuntime || ++attempts > 100) {
+        clearInterval(timer);
+        callback();
+      }
+    }, 50);
+  }
+
+  // 在 head 里执行时，移动浏览器的布局宽度可能还没按 viewport meta 更新；
+  // 面板是否加载延后到 DOMContentLoaded 再判定。倍率 runtime 不受影响。
+  function whenLayoutReady(callback) {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', callback, { once: true });
+    } else {
+      callback();
+    }
+  }
+
+  function loadGmIfRequested() {
+    if (gmRequested()) {
+      loadGmRuntime(function () {
+        whenLayoutReady(function () {
+          if (!isDesktopPage()) {
+            console.info('[i18n] 非桌面版页面，已忽略 GM 参数');
+            return;
+          }
+          injectScript('i18n-gm-script', 'i18n/gm.js');
+        });
+      });
+      return;
+    }
+
+    if (gmEnabled()) loadGmRuntime();
   }
 
   loadGmIfRequested();

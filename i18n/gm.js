@@ -1,13 +1,10 @@
 /* i18n/gm.js — 本地 GM 控制台
  *
- * 仅在 URL 带 ?gm=1 或 #gm 时由 i18n.js 动态加载，正常玩家不会看到入口。
- * 功能：
- *   - 修改金币、当前需求值与技能值
- *   - 以倍率调整各项消耗速度（1x = 原版，越小越慢）
- *   - 调整死亡计时长度
+ * 仅在 URL 带 ?gm=1 或 #gm、且当前是桌面版页面时由 i18n.js 动态加载。
+ * 面板负责数值修改、倍率设置和总开关；倍率的实际应用由 gm-runtime.js 完成。
+ * 总开关打开后，即使去掉 ?gm=1 再刷新，普通页面也会继续应用倍率。
  *
  * 速度倍率保存在本浏览器 localStorage（tamaweb_gm_config_v1），
- * 通过包装 Pet.prototype.statsManager 在每次结算前应用；
  * 不写入存档，也不修改游戏默认值。
  *
  * 本文件属于本地开发工具，禁止把入口暴露到正常 UI。
@@ -19,8 +16,9 @@
   var STORAGE_KEY = 'tamaweb_gm_config_v1';
   var PANEL_ID = 'i18n-gm-panel';
   var STYLE_ID = 'i18n-gm-style';
-  var MAX_RATE_MULT = 3;
-  var MAX_DEATH_MULT = 5;
+  var RUNTIME_SCRIPT_ID = 'i18n-gm-runtime-script';
+  var DEFAULT_MAX_RATE_MULT = 3;
+  var DEFAULT_MAX_DEATH_MULT = 5;
 
   var RATE_FIELDS = [
     { key: 'hunger_depletion_rate', label: '变饿速度', maxKey: 'max_hunger' },
@@ -30,13 +28,6 @@
     { key: 'health_depletion_rate', label: '掉健康速度', maxKey: 'max_health' },
     { key: 'cleanliness_depletion_rate', label: '变脏速度', maxKey: 'max_cleanliness' },
     { key: 'discipline_depletion_rate', label: '教养下降速度', maxKey: 'max_discipline' }
-  ];
-
-  var DEATH_FIELDS = [
-    'max_death_tick',
-    'baby_max_death_tick',
-    'child_max_death_tick',
-    'teen_max_death_tick'
   ];
 
   var VALUE_FIELDS = [
@@ -56,6 +47,7 @@
   ];
 
   var cfg = {
+    enabled: false,
     rates: {},
     deathMult: 1
   };
@@ -72,6 +64,7 @@
     values: {},
     rates: {},
     death: null,
+    master: null,
     info: null,
     msg: null
   };
@@ -93,6 +86,32 @@
       return null;
     }
   }
+
+  function runtime() {
+    return window.__tamawebGmRuntime || null;
+  }
+
+  function maxRateMult() {
+    var rt = runtime();
+    return rt ? rt.MAX_RATE_MULT : DEFAULT_MAX_RATE_MULT;
+  }
+
+  function maxDeathMult() {
+    var rt = runtime();
+    return rt ? rt.MAX_DEATH_MULT : DEFAULT_MAX_DEATH_MULT;
+  }
+
+  // 正常情况下 i18n.js 会先加载 runtime；这里兜底支持直接打开 gm.js 的情况。
+  function ensureRuntime() {
+    if (runtime() || document.getElementById(RUNTIME_SCRIPT_ID)) return;
+    var script = document.createElement('script');
+    script.id = RUNTIME_SCRIPT_ID;
+    script.src = 'i18n/gm-runtime.js';
+    script.async = false;
+    (document.head || document.documentElement).appendChild(script);
+  }
+
+  ensureRuntime();
 
   function h(tag, attrs, children) {
     var el = document.createElement(tag);
@@ -127,89 +146,60 @@
 
   // ---- 配置读写 ----
 
+  function readStoredConfig() {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+    } catch (e) {
+      return null;
+    }
+  }
+
   function loadConfig() {
+    cfg.enabled = false;
+    cfg.rates = {};
     RATE_FIELDS.forEach(function (field) {
       cfg.rates[field.key] = 1;
     });
-    var saved;
-    try {
-      saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
-    } catch (e) {
-      saved = null;
-    }
+    cfg.deathMult = 1;
+
+    var rt = runtime();
+    var saved = rt ? rt.getConfig() : readStoredConfig();
     if (!saved || typeof saved !== 'object') return;
 
+    cfg.enabled = saved.enabled === true;
     RATE_FIELDS.forEach(function (field) {
       var raw = saved.rates && saved.rates[field.key];
-      cfg.rates[field.key] = clamp(toNumber(raw, 1), 0, MAX_RATE_MULT);
+      cfg.rates[field.key] = clamp(toNumber(raw, 1), 0, maxRateMult());
     });
-    cfg.deathMult = clamp(toNumber(saved.deathMult, 1), 0.25, MAX_DEATH_MULT);
+    cfg.deathMult = clamp(toNumber(saved.deathMult, 1), 0.25, maxDeathMult());
   }
 
   function saveConfig() {
+    var rt = runtime();
+    if (rt) {
+      var saved = rt.save({
+        enabled: cfg.enabled,
+        rates: cfg.rates,
+        deathMult: cfg.deathMult
+      });
+      cfg.enabled = saved.enabled;
+      RATE_FIELDS.forEach(function (field) {
+        cfg.rates[field.key] = saved.rates[field.key];
+      });
+      cfg.deathMult = saved.deathMult;
+      return;
+    }
+
     try {
       localStorage.setItem(
         STORAGE_KEY,
-        JSON.stringify({ rates: cfg.rates, deathMult: cfg.deathMult })
+        JSON.stringify({
+          enabled: cfg.enabled,
+          rates: cfg.rates,
+          deathMult: cfg.deathMult
+        })
       );
     } catch (e) {}
-  }
-
-  // ---- 速度倍率 hook ----
-
-  function ensureBase(pet) {
-    if (!pet || !pet.stats || pet.__gmBaseRates) return;
-    var base = { rates: {}, death: {} };
-    RATE_FIELDS.forEach(function (field) {
-      if (typeof pet.stats[field.key] === 'number') {
-        base.rates[field.key] = pet.stats[field.key];
-      }
-    });
-    DEATH_FIELDS.forEach(function (key) {
-      if (typeof pet.stats[key] === 'number') {
-        base.death[key] = pet.stats[key];
-      }
-    });
-    pet.__gmBaseRates = base;
-  }
-
-  function applyRates(pet) {
-    if (!pet || !pet.stats) return;
-    ensureBase(pet);
-    var base = pet.__gmBaseRates;
-    if (!base) return;
-
-    RATE_FIELDS.forEach(function (field) {
-      var baseValue = base.rates[field.key];
-      if (typeof baseValue === 'number') {
-        pet.stats[field.key] = baseValue * rateMult(field.key);
-      }
-    });
-    DEATH_FIELDS.forEach(function (key) {
-      var baseValue = base.death[key];
-      if (typeof baseValue === 'number') {
-        pet.stats[key] = baseValue * cfg.deathMult;
-      }
-    });
-  }
-
-  var hookInstalled = false;
-
-  function installHook() {
-    if (hookInstalled || typeof Pet === 'undefined') return false;
-    var original = Pet.prototype.statsManager;
-    if (typeof original !== 'function') return false;
-
-    Pet.prototype.statsManager = function (isOfflineProgression, hour) {
-      try {
-        applyRates(this);
-      } catch (e) {
-        console.warn('[gm] apply rates failed', e);
-      }
-      return original.call(this, isOfflineProgression, hour);
-    };
-    hookInstalled = true;
-    return true;
   }
 
   // ---- 界面 ----
@@ -245,6 +235,9 @@
       '#' + PANEL_ID + ' button.gm-btn:hover{background:#1d4ed8;}',
       '#' + PANEL_ID + ' button.gm-btn.secondary{background:#374151;}',
       '#' + PANEL_ID + ' button.gm-btn.secondary:hover{background:#4b5563;}',
+      '#' + PANEL_ID + ' .gm-switch-row{display:flex;align-items:center;gap:8px;cursor:pointer;color:#e5e7eb;}',
+      '#' + PANEL_ID + ' .gm-toggle{all:revert;width:16px;height:16px;margin:0;accent-color:#60a5fa;cursor:pointer;}',
+      '#' + PANEL_ID + ' .gm-hint{display:block;margin-top:6px;color:#6b7280;font-size:11px;}',
       '#' + PANEL_ID + ' .gm-rate-row{display:grid;grid-template-columns:80px 1fr 42px 92px;gap:8px;align-items:center;margin:5px 0;}',
       '#' + PANEL_ID + ' .gm-rate-row label{color:#d1d5db;}',
       '#' + PANEL_ID + ' .gm-rate-row input[type=range]{all:revert;width:100%;accent-color:#60a5fa;cursor:pointer;}',
@@ -316,6 +309,43 @@
     return grid;
   }
 
+  function refreshMasterHint() {
+    if (!refs.master) return;
+    refs.master.hint.textContent = cfg.enabled
+      ? '已启用：下方倍率会在本浏览器持续生效，去掉 ?gm=1 刷新后仍然有效'
+      : '已关闭：下方倍率只保存，不会生效';
+  }
+
+  function buildMasterSection() {
+    var checkbox = h('input', {
+      type: 'checkbox',
+      class: 'gm-toggle',
+      'data-gm-enabled': '1'
+    });
+    checkbox.checked = cfg.enabled;
+    var hint = h('div', { class: 'gm-hint', text: '' });
+
+    checkbox.addEventListener('change', function () {
+      cfg.enabled = checkbox.checked;
+      saveConfig();
+      refreshMasterHint();
+      refreshAllRateRows();
+      setMessage(cfg.enabled ? '速度倍率已启用' : '速度倍率已关闭');
+    });
+
+    refs.master = { checkbox: checkbox, hint: hint };
+    var section = h('div', { class: 'gm-section' }, [
+      h('h3', { text: '速度倍率总开关' }),
+      h('label', { class: 'gm-switch-row' }, [
+        checkbox,
+        h('span', { text: '启用下方消耗速度与死亡计时倍率' })
+      ]),
+      hint
+    ]);
+    refreshMasterHint();
+    return section;
+  }
+
   function buildRateSection() {
     var section = h('div', { class: 'gm-section' }, [
       h('h3', { text: '消耗速度（1x = 原版，越小越慢）' })
@@ -325,7 +355,7 @@
       var range = h('input', {
         type: 'range',
         min: 0,
-        max: String(MAX_RATE_MULT),
+        max: String(maxRateMult()),
         step: '0.05',
         'data-rate': field.key,
         value: String(rateMult(field.key))
@@ -339,11 +369,9 @@
         field: field
       };
       range.addEventListener('input', function () {
-        cfg.rates[field.key] = clamp(Number(range.value), 0, MAX_RATE_MULT);
+        cfg.rates[field.key] = clamp(Number(range.value), 0, maxRateMult());
         saveConfig();
         refreshRateRow(field);
-        var app = getApp();
-        if (app && app.pet) applyRates(app.pet);
       });
       section.appendChild(
         h('div', { class: 'gm-rate-row' }, [
@@ -387,7 +415,7 @@
     var range = h('input', {
       type: 'range',
       min: '0.25',
-      max: String(MAX_DEATH_MULT),
+      max: String(maxDeathMult()),
       step: '0.05',
       'data-death': '1',
       value: String(cfg.deathMult)
@@ -396,11 +424,9 @@
     refs.death = { range: range, value: valueLabel };
 
     range.addEventListener('input', function () {
-      cfg.deathMult = clamp(Number(range.value), 0.25, MAX_DEATH_MULT);
+      cfg.deathMult = clamp(Number(range.value), 0.25, maxDeathMult());
       saveConfig();
       refreshDeathRow();
-      var app = getApp();
-      if (app && app.pet) applyRates(app.pet);
     });
 
     return h('div', { class: 'gm-section' }, [
@@ -439,6 +465,7 @@
         h('div', { class: 'gm-body' }, [
           refs.info,
           buildValueSection(),
+          buildMasterSection(),
           buildRateSection(),
           buildDeathSection(),
           h('div', { class: 'gm-actions' }, [
@@ -550,32 +577,32 @@
   function refreshAllRateRows() {
     RATE_FIELDS.forEach(refreshRateRow);
     refreshDeathRow();
+    refreshMasterHint();
   }
 
   function estimateTime(field) {
     var app = getApp();
     if (!app || !app.pet || !app.pet.stats) return '';
     var stats = app.pet.stats;
-    var mult = rateMult(field.key);
+    var mult = cfg.enabled ? rateMult(field.key) : 1;
     if (mult === 0) return '冻结';
-    ensureBase(app.pet);
-    var base = app.pet.__gmBaseRates.rates[field.key];
+    var rt = runtime();
+    var base = rt ? rt.getBaseRate(app.pet, field.key) : stats[field.key];
     var max = stats[field.maxKey];
     if (typeof base !== 'number' || !base || typeof max !== 'number') return '';
     return '约 ' + formatDuration(max / (base * 2 * mult));
   }
 
   function setAllRates(value) {
+    var rate = clamp(Number(value), 0, maxRateMult());
     RATE_FIELDS.forEach(function (field) {
-      cfg.rates[field.key] = value;
+      cfg.rates[field.key] = rate;
       var ref = refs.rates[field.key];
-      if (ref) ref.range.value = String(value);
+      if (ref) ref.range.value = String(rate);
     });
     saveConfig();
     refreshAllRateRows();
-    var app = getApp();
-    if (app && app.pet) applyRates(app.pet);
-    setMessage('已设置全部倍率为 ' + value + 'x');
+    setMessage('已设置全部倍率为 ' + rate + 'x');
   }
 
   function resetRates() {
@@ -601,15 +628,11 @@
     }
   });
 
-  loadConfig();
-
   function boot() {
+    loadConfig();
     buildPanel();
-    if (typeof Pet !== 'undefined') installHook();
     var app = getApp();
     if (app && app.pet) {
-      ensureBase(app.pet);
-      applyRates(app.pet);
       syncFromGame();
       refreshAllRateRows();
     }
@@ -617,9 +640,8 @@
 
   var attempts = 0;
   var timer = setInterval(function () {
-    if (typeof Pet !== 'undefined') installHook();
     var app = getApp();
-    if (app && app.pet) {
+    if (runtime() && app && app.pet) {
       clearInterval(timer);
       boot();
       return;
