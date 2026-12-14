@@ -859,6 +859,8 @@
     "Take a vacation!": "去度一次假吧！",
     "Take it one day at a time. The tough moments are only temporary, and better days are just around the corner.": "一天一天慢慢来就好，难熬的时刻只是暂时的，更好的日子就在转角等着你。",
     "Tamaweb": "Tamaweb",
+    "Tap when both flags are facing down!": "当两面旗子都朝下时点击！",
+    "Thanks for ordering!": "感谢下单！",
     "Thanks for ordering! Your order will arrive shortly!": "感谢下单！你的外卖马上就送到！",
     "Thanks to your warmth and cheer, today is officially better! Spread those good vibes!": "多亏了你的温暖与笑脸，今天正式变成超级棒的一天！继续传递好心情吧！",
     "The + symbol represents the drop chance for each entry. The more + symbols, the higher the chance of that item dropping.": "+ 号越多，代表该物品的掉落概率越高。",
@@ -1027,9 +1029,11 @@
     "You might lose your progress if you continue!": "继续加载可能会导致部分进度丢失！",
     "You poorer than me...": "你比我还穷……",
     "You take 3 pictures to use as ingredients for your soup! after that, tap to stir until it's mixed!": "先拍 3 张照片当作熬汤食材！拍完后连续点击搅拌均匀吧！",
+    "You've received $200 and": "你获得了 $200，还有",
     "Your animal(s) will be taken care of while you are away!": "你度假期间，小动物们也会被照顾得妥妥当当！",
     "Your friend code has been copied to the clipboard!": "你的好友代码已复制到剪贴板！",
     "Your friend must have uploaded their character to": "你的好友必须先将角色上传至",
+    "Your order will arrive shortly!": "你的外卖马上就送到！",
     "Your room came fully furnished.<br><br>Would you like to remove the default furniture set and customize it?": "当前房间是精装配套家具，要移除默认家具并亲自自由布置吗？",
     "Your username cannot have less than 5 characters.": "用户名不能少于 5 个字符。",
     "Your username cannot have more than 18 characters.": "用户名不能超过 18 个字符。",
@@ -2339,7 +2343,7 @@
       "replace": "用二段跳收集全部 <br> $1 <br> 同时小心躲开 <br> $2"
     },
     {
-      "pattern": "^Catch as much (<img[^>]+>) while avoiding (<img[^>]+>)$",
+      "pattern": "^Catch as much (<img[^>]*>(?:</img>)?) while avoiding (<img[^>]*>(?:</img>)?)$",
       "replace": "尽可能多接住 $1，同时小心躲开 $2！"
     },
     {
@@ -2761,6 +2765,18 @@
     {
       "pattern": "^Working takes real-time minutes <i[^>]*><\\/i>, you can close the game while your pet is at work and come back later\\.$",
       "replace": "打工消耗的是现实时间，期间可以关闭游戏，等时间到了再回来收工。"
+    },
+    {
+      "pattern": "^Congratulations! (.+?) got \\$250!$",
+      "replace": "恭喜！$1 获得了 $$250！"
+    },
+    {
+      "pattern": "^(.+?) is no longer an immortal!$",
+      "replace": "$1 不再是永生之身了！"
+    },
+    {
+      "pattern": "^Scratch a <div[^>]*>([\\s\\S]+?) lucky ticket</div> once a day for free!$",
+      "replace": "每天可以免费刮一张 $1 幸运刮刮卡！"
     }
   ]
 }
