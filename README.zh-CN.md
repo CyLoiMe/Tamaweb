@@ -48,19 +48,21 @@ docker/update.sh
 | 路径 | 说明 |
 |---|---|
 | `i18n/i18n.js` | 翻译层：注入字体、翻译文本节点、包装渲染函数 |
-| `i18n/zh-CN.json` | 词典：`exact` 精确词条 + `templates` 动态模板 |
+| `i18n/zh-CN.json` | 词典：`exact` 精确词条 + `templates` 动态模板 + 运行时生成文本数据段 |
 | `i18n/gm.js` | 本地 GM 控制台，仅在桌面版页面带 `?gm=1` 时加载 |
 | `i18n/gm-runtime.js` | 已开启倍率的常驻应用层，普通页面也会加载 |
 | `i18n/fonts/` | 中文像素字体、OFL 许可与版本信息 |
 | `i18n/update-font.sh` | 更新字体到上游最新 release（`--check` 仅检查） |
 | `docker/` | Nginx 配置、`__enter` 启动脚本、部署更新脚本 |
-| `docs/` | 部署、字体与 GM 文档 |
+| `docs/` | 部署、字体、GM 与运行时文本本地化文档 |
 
 ## 本地化说明
 
 - 只替换文本节点，或在文本进入 DOM 前于渲染函数层替换，不使用 `innerHTML` 改写页面。
 - 不翻译玩家输入内容（宠物名、用户名等）。
 - 动态文本使用正则模板，变量通过捕获组回填。
+- 宠物随机对白与邮局写信由运行时生成，通过 `i18n.js` 挂钩并用词级表/中文语料翻译，
+  详见 [docs/i18n-runtime.md](docs/i18n-runtime.md)。
 - 中文由 Fusion Pixel 像素字体渲染，拉丁字符仍使用上游 `Pixel` / `PixelOld`。
 - 字体版本记录在 `i18n/fonts/version.json`，更新方式见 [docs/fonts.md](docs/fonts.md)。
 
@@ -73,7 +75,8 @@ docker/update.sh
 
 ## 已知限制
 
-写信小游戏与八号球的回答由英文语料随机生成，暂不翻译；其余界面均已中文化。
+宠物对白与邮局写信已使用中文词表/中文语料本地化，其中写信语料为自建中文分词语料，
+并非上游英文语料的逐句翻译；私信（send message）的自动回复仍按上游英文语料生成。
 
 ## 上游同步
 

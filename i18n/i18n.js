@@ -126,10 +126,12 @@
 
   loadGmIfRequested();
 
-  var dict = { exact: {}, templates: [] };
+  var dict = { exact: {}, templates: [], petDialogue: null, letterGame: null };
   var ready = false;
   var started = false;
   var isApplying = false;
+  var petDialogueIndex = null;
+  var chineseLetterVocab = null;
 
   function hasOwn(obj, key) {
     return Object.prototype.hasOwnProperty.call(obj, key);
@@ -224,6 +226,127 @@
     return str;
   }
 
+  function buildPetTranslationMap(entries, translations) {
+    var map = new Map();
+    if (!Array.isArray(entries) || !translations) return map;
+    for (var i = 0; i < entries.length; i++) {
+      var word = entries[i];
+      if (typeof word !== 'string') continue;
+      if (!hasOwn(translations, word)) continue;
+      var zh = translations[word];
+      if (typeof zh === 'string' && zh) map.set(word, zh);
+    }
+    return map;
+  }
+
+  function getPetDialogueIndex() {
+    if (petDialogueIndex) return petDialogueIndex;
+    var cfg = dict.petDialogue;
+    if (!cfg || typeof wordBank === 'undefined' || !wordBank) return null;
+
+    petDialogueIndex = {
+      slot1: buildPetTranslationMap(wordBank.slot1, cfg.slot1),
+      slot2: buildPetTranslationMap(wordBank.slot2, cfg.slot2),
+      slot3: buildPetTranslationMap(wordBank.slot3, cfg.slot3),
+      questionStarters: buildPetTranslationMap(wordBank.questionStarters, cfg.questionStarters)
+    };
+    return petDialogueIndex;
+  }
+
+  function matchPetPrefix(map, text) {
+    var best = null;
+    map.forEach(function (zh, en) {
+      if (text.length > en.length && text.charAt(en.length) === ' ' && text.slice(0, en.length) === en) {
+        if (!best || en.length > best.en.length) {
+          best = { en: en, zh: zh };
+        }
+      }
+    });
+    return best;
+  }
+
+  // Pet random dialogue comes from Utils.js wordBank:
+  //   slot1 + slot2 + slot3, or questionStarter + slot3.
+  // Only translate when the whole string decomposes exactly into runtime wordBank entries.
+  function translatePetDialogue(raw) {
+    var idx = getPetDialogueIndex();
+    if (!idx) return null;
+    var key = normalizeText(raw);
+    if (!key) return null;
+
+    var starter = matchPetPrefix(idx.questionStarters, key);
+    if (starter) {
+      var rest = key.slice(starter.en.length + 1);
+      if (idx.slot3.has(rest)) {
+        var tail = idx.slot3.get(rest);
+        return starter.zh.indexOf('{x}') !== -1
+          ? starter.zh.replace('{x}', tail)
+          : starter.zh + tail + '？';
+      }
+    }
+
+    var s1 = matchPetPrefix(idx.slot1, key);
+    if (!s1) return null;
+    var afterS1 = key.slice(s1.en.length + 1);
+    var s2 = matchPetPrefix(idx.slot2, afterS1);
+    if (!s2) return null;
+    var afterS2 = afterS1.slice(s2.en.length + 1);
+    if (!idx.slot3.has(afterS2)) return null;
+    return s1.zh + s2.zh + idx.slot3.get(afterS2);
+  }
+
+  function getChineseLetterVocab() {
+    if (chineseLetterVocab) return chineseLetterVocab;
+    var lg = dict.letterGame;
+    if (!lg) return null;
+    var vocab = new Set();
+    var lines = Array.isArray(lg.corpus)
+      ? lg.corpus
+      : (typeof lg.corpus === 'string' ? [lg.corpus] : []);
+    for (var i = 0; i < lines.length; i++) {
+      var tokens = String(lines[i] || '').split(/\s+/);
+      for (var j = 0; j < tokens.length; j++) {
+        if (tokens[j]) vocab.add(tokens[j]);
+      }
+    }
+    if (Array.isArray(lg.startingWords)) {
+      for (var k = 0; k < lg.startingWords.length; k++) {
+        if (lg.startingWords[k]) vocab.add(String(lg.startingWords[k]));
+      }
+    }
+    chineseLetterVocab = vocab;
+    return chineseLetterVocab;
+  }
+
+  function formatChineseLetterText(raw) {
+    var vocab = getChineseLetterVocab();
+    if (!vocab) return null;
+    var key = normalizeText(raw);
+    if (!key) return null;
+    var last = key.charAt(key.length - 1);
+    if (last !== '.' && last !== '。') return null;
+    var body = key.slice(0, -1);
+    if (!body) return null;
+    var tokens = body.split(' ');
+    for (var i = 0; i < tokens.length; i++) {
+      if (!vocab.has(tokens[i])) return null;
+    }
+    return tokens.join('') + '。';
+  }
+
+  function formatChineseLetterNode(textNode) {
+    var parent = textNode.parentElement;
+    if (!parent || SKIP_TAGS.has(parent.tagName)) return false;
+    var letterText = parent.closest('#text');
+    if (!letterText || parent.closest('i')) return false;
+    var raw = textNode.nodeValue;
+    if (!raw || !raw.trim()) return false;
+    var formatted = formatChineseLetterText(raw);
+    if (formatted === null) return false;
+    if (formatted !== raw) textNode.nodeValue = formatted;
+    return true;
+  }
+
   function shouldSkipTextNode(textNode) {
     var parent = textNode.parentElement;
     if (!parent || SKIP_TAGS.has(parent.tagName)) return true;
@@ -249,6 +372,7 @@
 
   function applyNode(textNode, protectedNames) {
     if (!textNode || textNode.nodeType !== 3) return;
+    if (formatChineseLetterNode(textNode)) return;
     if (shouldSkipTextNode(textNode)) return;
 
     var raw = textNode.nodeValue;
@@ -471,11 +595,16 @@
         App.displayMessageBubble = function (content, icon, pitch) {
           var nextContent = content;
           if (typeof content === 'string') {
-            var isPlaydateWant = App.petDefinition && App.petDefinition.stats &&
-              App.petDefinition.stats.current_want && App.petDefinition.stats.current_want.type === 'playdate';
-            var protectedNames = collectProtectedNames();
-            if (!isPlaydateWant || !protectedNames.has(normalizeText(content))) {
-              nextContent = translateString(content, protectedNames);
+            var petLine = translatePetDialogue(content);
+            if (petLine !== null) {
+              nextContent = petLine;
+            } else {
+              var isPlaydateWant = App.petDefinition && App.petDefinition.stats &&
+                App.petDefinition.stats.current_want && App.petDefinition.stats.current_want.type === 'playdate';
+              var protectedNames = collectProtectedNames();
+              if (!isPlaydateWant || !protectedNames.has(normalizeText(content))) {
+                nextContent = translateString(content, protectedNames);
+              }
             }
           }
           return origDisplayBubble.call(this, nextContent, icon, pitch);
@@ -491,6 +620,57 @@
         return origEnterDialog.call(this, speakerPetDef, nextText);
       };
       Activities.enterDialog.__i18nWrapped = true;
+    }
+
+    // Post office letter mini-game: swap the English Markov corpus for the
+    // tokenized Chinese corpus, but keep MessageAnswerGenerator (send message)
+    // on its original English corpus to avoid breaking its user-input splitting.
+    if (typeof StoryGenerator !== 'undefined' && StoryGenerator.prototype &&
+        !StoryGenerator.prototype.__i18nDeserializeWrapped) {
+      var origDeserialize = StoryGenerator.prototype.deserialize;
+      StoryGenerator.prototype.deserialize = function (compactStory) {
+        var lg = dict.letterGame;
+        var isMessageGenerator = typeof MessageAnswerGenerator !== 'undefined' &&
+          (this instanceof MessageAnswerGenerator);
+        var isDefaultStory = typeof STORIES !== 'undefined' && compactStory === STORIES.a0;
+        if (lg && !isMessageGenerator && isDefaultStory && typeof this.loadRaw === 'function') {
+          var lines = Array.isArray(lg.corpus)
+            ? lg.corpus
+            : (typeof lg.corpus === 'string' ? [lg.corpus] : []);
+          this.loadRaw(lines.join(' '));
+          this.allWords = this.normalized
+            ? this.normalized.split(' ').filter(function (word) { return !!word; })
+            : [];
+          if (Array.isArray(lg.startingWords)) this.startingWords = lg.startingWords.slice();
+          if (Array.isArray(lg.forbiddenEndWords)) this.forbiddenEndWords = lg.forbiddenEndWords.slice();
+          this.__i18nChineseCorpus = true;
+          return;
+        }
+        return origDeserialize.apply(this, arguments);
+      };
+      StoryGenerator.prototype.__i18nDeserializeWrapped = true;
+
+      var origGetRandomNextWords = StoryGenerator.prototype.getRandomNextWords;
+      if (typeof origGetRandomNextWords === 'function' && !StoryGenerator.prototype.__i18nNextWordsWrapped) {
+        StoryGenerator.prototype.getRandomNextWords = function (currentWord, count) {
+          var limit = typeof count === 'number' ? count : 3;
+          var list = origGetRandomNextWords.call(this, currentWord, count);
+          if (!this.__i18nChineseCorpus || !currentWord || !Array.isArray(list) || list.length >= limit) {
+            return list;
+          }
+          if (!Array.isArray(this.allUniqueWords) || !this.allUniqueWords.length) return list;
+          var attempts = 0;
+          while (list.length < limit && attempts < 512) {
+            attempts++;
+            var word = this.allUniqueWords[Math.floor(Math.random() * this.allUniqueWords.length)];
+            if (typeof word === 'string' && word && list.indexOf(word) === -1) {
+              list.push(word);
+            }
+          }
+          return list;
+        };
+        StoryGenerator.prototype.__i18nNextWordsWrapped = true;
+      }
     }
 
     if (typeof window !== 'undefined' && window.confirm && !window.confirm.__i18nWrapped) {
@@ -567,6 +747,10 @@
       dict.templates = (data.templates || []).map(function (t) {
         return { pattern: t.pattern, re: new RegExp(t.pattern), replace: t.replace };
       });
+      dict.petDialogue = data.petDialogue || null;
+      dict.letterGame = data.letterGame || null;
+      petDialogueIndex = null;
+      chineseLetterVocab = null;
       ready = true;
       if (document.readyState === 'loading') {
         document.addEventListener('DOMContentLoaded', start);
